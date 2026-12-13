@@ -98,3 +98,35 @@ h3 {
 .callout-note {
   border-left: 4px solid var(--fern-mid);
 }
+/* Hero image banner (pages that set title-block-banner to an image). */
+.quarto-title-banner {
+  position: relative;
+  min-height: 26rem;
+  display: flex;
+  align-items: flex-end;
+  background-position: center 58%;
+}
+
+/* Darken the bottom of the photo so the title stays readable. */
+.quarto-title-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.7) 100%);
+}
+
+.quarto-title-banner > * {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.quarto-title-banner h1.title,
+.quarto-title-banner .subtitle {
+  color: #ffffff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.quarto-title-banner .subtitle {
+  font-size: 1rem;
+}

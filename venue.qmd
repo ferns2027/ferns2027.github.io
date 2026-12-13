@@ -1,13 +1,25 @@
 ---
 title: "Venue / Access"
+subtitle: "Tokyo Bay and Sarushima Island from Chuo Park, a short walk up Korekkiri-zaka (\"Never-Again Slope\") from the venue"
+title-block-banner: images/chuo-park-sarushima.jpg
+title-block-banner-color: white
 ---
 
 ## Conference site
 
 The conference will be held at the [Yokosuka City Cultural Hall](https://yokosuka-bunka.info/), in Yokosuka, Kanagawa Prefecture, Japan.
 
+![Yokosuka City Cultural Hall, the conference venue](images/cultural-hall.jpg){fig-alt="Exterior of the Yokosuka City Cultural Hall"}
+
 Yokosuka is a port city [located about 50 km south of Tokyo](https://www.google.com/maps/place/Yokosuka+City+Culture+Hall/@35.2747754,139.6722186,17z/data=!3m1!4b1!4m6!3m5!1s0x60183ff36b0c146d:0xe4e0103f0c9977eb!8m2!3d35.2747754!4d139.6722186!16s%2Fg%2F1vhly46y?entry=ttu&g_ep=EgoyMDI2MDUxMS4wIKXMDSoASAFQAw%3D%3D).
 It is accessible by train from Haneda Airport (about 1.5 hr) or Narita Airport (about 2.5 hr).
+
+![Mikasa Park and the memorial ship Mikasa, Yokosuka](images/mikasa-park.jpg){fig-alt="Mikasa Park and the museum battleship Mikasa on Yokosuka harbor"}
+
+![Verny Park, a waterfront park with roses and views of Yokosuka harbor](images/verny-park.jpg){fig-alt="Verny Park on the Yokosuka waterfront"}
+
+![*Athyrium yokoscense* (ヘビノネゴザ), a fern whose species name refers to Yokosuka](images/athyrium-yokoscense.jpg){fig-alt="Fronds of the fern Athyrium yokoscense" width=70%}
+
 
 ## Access
 
@@ -35,3 +47,13 @@ Buses going to the "Bunka Kaikan Mae" bus stop from JR Yokosuka station
 | ② | 須 5 | For “Nagai” |
 | ② | 須 8 | For “Misakiguchi Station” |
 | ② | 須 11 | For “YRP Center” |
+
+## Image credits
+
+- *Athyrium yokoscense*: [Kim, Hyun-tae](https://www.inaturalist.org/observations/3773883), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via iNaturalist.
+- Yokosuka City Cultural Hall: [Ryo FUKAsawa](https://commons.wikimedia.org/wiki/File:%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8_Nov_18,_2012.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.
+- View from Chuo Park: [Quercus acuta](https://commons.wikimedia.org/wiki/File:Heiwa_Chuo_Park_-_06.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
+- Mikasa Park and museum ship: [Fritzmann2002](https://commons.wikimedia.org/wiki/File:Mikasa_park_and_museum_ship.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
+- Verny Park: [Dandy1022](https://commons.wikimedia.org/wiki/File:Verny_Park,_Yokosuka,_Japan.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
+
+Images were resized for web use.

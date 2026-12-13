@@ -1,12 +1,24 @@
 ---
 title: "会場・アクセス"
+subtitle: "会場脇の「これっきり坂」を上った中央公園から望む東京湾と猿島"
+title-block-banner: images/chuo-park-sarushima.jpg
+title-block-banner-color: white
 ---
 
 ## 会議会場
 
 会議は、神奈川県横須賀市にある[横須賀市文化会館](https://yokosuka-bunka.info/)で開催されます。
 
+![会議会場の横須賀市文化会館](images/cultural-hall.jpg){fig-alt="横須賀市文化会館の外観"}
+
 横須賀は港町で、[東京の南約50km](https://www.google.com/maps/place/Yokosuka+City+Culture+Hall/@35.2747754,139.6722186,17z/data=!3m1!4b1!4m6!3m5!1s0x60183ff36b0c146d:0xe4e0103f0c9977eb!8m2!3d35.2747754!4d139.6722186!16s%2Fg%2F1vhly46y?entry=ttu&g_ep=EgoyMDI2MDUxMS4wIKXMDSoASAFQAw%3D%3D)に位置しています。成田空港（約2.5時間）または羽田空港（約1.5時間）から電車でアクセスできます。
+
+![三笠公園と記念艦「三笠」（横須賀）](images/mikasa-park.jpg){fig-alt="横須賀港に面した三笠公園と記念艦三笠"}
+
+![ヴェルニー公園：バラと横須賀港の眺めを楽しめる海沿いの公園](images/verny-park.jpg){fig-alt="横須賀の海沿いにあるヴェルニー公園"}
+
+![ヘビノネゴザ（*Athyrium yokoscense*）：学名は横須賀に由来](images/athyrium-yokoscense.jpg){fig-alt="ヘビノネゴザの葉" width=70%}
+
 
 ## アクセス
 
@@ -34,3 +46,13 @@ JR横須賀駅から「文化会館前」バス停へ向かうバス
 | ② | 須 5 | 「永井」行き |
 | ② | 須 8 | 「三崎口駅」行き |
 | ② | 須 11 | 「YRPセンター」行き |
+
+## 画像クレジット
+
+- ヘビノネゴザ：[Kim, Hyun-tae](https://www.inaturalist.org/observations/3773883)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)、iNaturalist より。
+- 横須賀市文化会館：[Ryo FUKAsawa](https://commons.wikimedia.org/wiki/File:%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8_Nov_18,_2012.jpg)、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.ja)、Wikimedia Commons より。
+- 中央公園からの眺め：[Quercus acuta](https://commons.wikimedia.org/wiki/File:Heiwa_Chuo_Park_-_06.jpg)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)、Wikimedia Commons より。
+- 三笠公園と記念艦三笠：[Fritzmann2002](https://commons.wikimedia.org/wiki/File:Mikasa_park_and_museum_ship.jpg)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)、Wikimedia Commons より。
+- ヴェルニー公園：[Dandy1022](https://commons.wikimedia.org/wiki/File:Verny_Park,_Yokosuka,_Japan.jpg)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)、Wikimedia Commons より。
+
+画像はウェブ用にリサイズしています。
