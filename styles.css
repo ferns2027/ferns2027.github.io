@@ -121,12 +121,14 @@ h3 {
   min-width: 0;
 }
 
-.quarto-title-banner h1.title,
-.quarto-title-banner .subtitle {
+.quarto-title-banner h1.title {
   color: #ffffff;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
 }
 
+/* Photo caption under the title: muted, like the page's figure captions. */
 .quarto-title-banner .subtitle {
-  font-size: 1rem;
+  color: #cfd4d8;
+  font-size: 0.9rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
 }
