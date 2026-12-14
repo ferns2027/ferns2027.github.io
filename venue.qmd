@@ -18,7 +18,7 @@ It is accessible by train from Haneda Airport (about 1.5 hr) or Narita Airport (
 
 ![Verny Park, a waterfront park with roses and views of Yokosuka harbor](images/verny-park.jpg){fig-alt="Verny Park on the Yokosuka waterfront"}
 
-![*Athyrium yokoscense* (ヘビノネゴザ), a fern whose species name refers to Yokosuka](images/athyrium-yokoscense.jpg){fig-alt="Fronds of the fern Athyrium yokoscense" width=70%}
+![*Athyrium yokoscense*, a fern whose specific epithet refers to Yokosuka](images/athyrium-yokoscense.jpg){fig-alt="Fronds of the fern Athyrium yokoscense" width=70%}
 
 
 ## Access
