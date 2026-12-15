@@ -18,7 +18,7 @@ It is accessible by train from Haneda Airport (about 1.5 hr) or Narita Airport (
 
 ![Verny Park, a waterfront park with roses and views of Yokosuka harbor](images/verny-park.jpg){fig-alt="Verny Park on the Yokosuka waterfront"}
 
-![*Athyrium yokoscense*, a fern whose specific epithet refers to Yokosuka](images/athyrium-yokoscense.jpg){fig-alt="Fronds of the fern Athyrium yokoscense" width=70%}
+![*Athyrium yokoscense*, a fern whose specific epithet refers to Yokosuka](images/athyrium-yokoscense.jpg){fig-alt="A frond of the fern Athyrium yokoscense" width=50%}
 
 
 ## Access
@@ -50,7 +50,7 @@ Buses going to the "Bunka Kaikan Mae" bus stop from JR Yokosuka station
 
 ## Image credits
 
-- *Athyrium yokoscense*: [Kim, Hyun-tae](https://www.inaturalist.org/observations/3773883), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via iNaturalist.
+- *Athyrium yokoscense*: Atsushi Ebihara, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Yokosuka City Cultural Hall: [Ryo FUKAsawa](https://commons.wikimedia.org/wiki/File:%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8_Nov_18,_2012.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.
 - View from Chuo Park: [Quercus acuta](https://commons.wikimedia.org/wiki/File:Heiwa_Chuo_Park_-_06.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
 - Mikasa Park and museum ship: [Fritzmann2002](https://commons.wikimedia.org/wiki/File:Mikasa_park_and_museum_ship.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
