@@ -2,4 +2,30 @@
 title: "Registration"
 ---
 
-TBA
+## Registration fees
+
+| Category | Fee |
+|---|---|
+| Regular | ¥25,000 |
+| Developing countries^\*^ | ¥15,000 |
+| Student | ¥12,000 |
+
+^\*^ Countries classified as "Low income", "Lower middle income", or "Upper middle income" on the [World Bank country and lending groups page](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups).
+
+The registration fee includes:
+
+- Asian Pteridology Symposium on August 3
+- Welcome reception on the evening of August 3
+- One-day excursion on August 4 (train fare is not included; please bring your own lunch)
+- International Fern Conference on August 5--7
+- Commemorative goods
+- Lunch boxes on August 3, 5, 6, and 7
+
+The conference banquet on the evening of August 5 requires separate registration (fee: ¥10,000).
+
+## Registration schedule
+
+- Registration opens: January 2027 (planned)
+- Registration deadline: May 30, 2027
+
+Further details, including the registration form, will be posted here later.
