@@ -3,6 +3,9 @@ title: "Venue / Access"
 subtitle: "Tokyo Bay and Sarushima Island from Chuo Park, a short walk up Korekkiri-zaka (\"Never-Again Slope\") from the venue"
 title-block-banner: images/chuo-park-sarushima.jpg
 title-block-banner-color: white
+toc: true
+toc-depth: 2
+toc-title: "On this page"
 ---
 
 ## Conference site
