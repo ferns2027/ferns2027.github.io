@@ -10,7 +10,7 @@ title: "Registration"
 | Developing countries^\*^ | ¥15,000 |
 | Student | ¥12,000 |
 
-^\*^ Countries classified as "Low income", "Lower middle income", or "Upper middle income" on the [World Bank country and lending groups page](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups). See the [full list of eligible countries](developing-countries.qmd).
+^\*^ Countries classified as "Low income", "Lower middle income", or "Upper middle income" by the [World Bank](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups) as of December 21, 2026. See the [full list of eligible countries](developing-countries.qmd), which will not change even if the World Bank revises its classifications.
 
 The registration fee includes:
 

@@ -6,7 +6,7 @@ Participants from the following countries are eligible for the **developing-coun
 
 Participants from countries and regions not listed here (for example, high-income economies such as Japan, Korea, and Taiwan) pay the regular fee.
 
-This list follows the World Bank classification for fiscal year 2027 (retrieved 2026-12-21; 131 countries and economies). The World Bank updates its classifications each July.
+This list is based on the World Bank classification for fiscal year 2027 as of 2026-12-21 (131 countries and economies). It is a fixed list for this conference and will **not** change even if the World Bank later revises its classifications.
 
 [Back to Registration](registration.qmd)
 

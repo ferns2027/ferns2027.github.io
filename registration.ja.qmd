@@ -10,7 +10,7 @@ title: "参加登録"
 | 発展途上国^\*^ | 15,000円 |
 | 学生 | 12,000円 |
 
-^\*^ [世界銀行の国分類のページ](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups)において "Low income"、"Lower middle income"、"Upper middle income" に分類された国。[対象国の一覧](developing-countries.qmd)もご覧ください。
+^\*^ [世界銀行の国分類のページ](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups)が2026年12月21日時点で "Low income"、"Lower middle income"、"Upper middle income" に分類している国。[対象国の一覧](developing-countries.qmd)をご覧ください。この一覧は、今後世界銀行の分類が変更されても変更しません。
 
 参加費には以下が含まれます。
 
