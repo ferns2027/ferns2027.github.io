@@ -1,0 +1,145 @@
+---
+title: "発展途上国料金の対象国一覧"
+---
+
+以下の国からの参加者は、**発展途上国**の参加費が適用されます。世界銀行が "Low income"、"Lower middle income"、"Upper middle income" に分類している国です（[世界銀行の国分類](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups)）。
+
+以下に掲載されていない国・地域（日本、韓国、台湾などの高所得国・地域）からの参加者は、一般の参加費となります。
+
+このリストは世界銀行の2027会計年度の分類に基づきます（2026-12-21取得、131の国・地域）。世界銀行は毎年7月に分類を更新します。
+
+[参加登録に戻る](registration.qmd)
+
+| 国・地域 | English | 世界銀行の所得分類 |
+|---|---|---|
+| アフガニスタン | Afghanistan | 低所得国（Low income） |
+| アルバニア | Albania | 高中所得国（Upper middle income） |
+| アルジェリア | Algeria | 高中所得国（Upper middle income） |
+| アンゴラ | Angola | 低中所得国（Lower middle income） |
+| アルゼンチン | Argentina | 高中所得国（Upper middle income） |
+| アルメニア | Armenia | 高中所得国（Upper middle income） |
+| アゼルバイジャン | Azerbaijan | 高中所得国（Upper middle income） |
+| バングラデシュ | Bangladesh | 低中所得国（Lower middle income） |
+| ベラルーシ | Belarus | 高中所得国（Upper middle income） |
+| ベリーズ | Belize | 高中所得国（Upper middle income） |
+| ベナン | Benin | 低中所得国（Lower middle income） |
+| ブータン | Bhutan | 低中所得国（Lower middle income） |
+| ボリビア | Bolivia | 低中所得国（Lower middle income） |
+| ボスニア・ヘルツェゴビナ | Bosnia and Herzegovina | 高中所得国（Upper middle income） |
+| ボツワナ | Botswana | 高中所得国（Upper middle income） |
+| ブラジル | Brazil | 高中所得国（Upper middle income） |
+| ブルキナファソ | Burkina Faso | 低所得国（Low income） |
+| ブルンジ | Burundi | 低所得国（Low income） |
+| カーボベルデ | Cabo Verde | 高中所得国（Upper middle income） |
+| カンボジア | Cambodia | 低中所得国（Lower middle income） |
+| カメルーン | Cameroon | 低中所得国（Lower middle income） |
+| 中央アフリカ共和国 | Central African Republic | 低所得国（Low income） |
+| チャド | Chad | 低所得国（Low income） |
+| 中国 | China | 高中所得国（Upper middle income） |
+| コロンビア | Colombia | 高中所得国（Upper middle income） |
+| コモロ | Comoros | 低中所得国（Lower middle income） |
+| コンゴ民主共和国 | Congo, Democratic Republic of the | 低所得国（Low income） |
+| コンゴ共和国 | Congo, Republic of the | 低中所得国（Lower middle income） |
+| キューバ | Cuba | 高中所得国（Upper middle income） |
+| コートジボワール | Côte d'Ivoire | 低中所得国（Lower middle income） |
+| ジブチ | Djibouti | 低中所得国（Lower middle income） |
+| ドミニカ国 | Dominica | 高中所得国（Upper middle income） |
+| ドミニカ共和国 | Dominican Republic | 高中所得国（Upper middle income） |
+| エクアドル | Ecuador | 高中所得国（Upper middle income） |
+| エジプト | Egypt | 低中所得国（Lower middle income） |
+| エルサルバドル | El Salvador | 高中所得国（Upper middle income） |
+| 赤道ギニア | Equatorial Guinea | 高中所得国（Upper middle income） |
+| エリトリア | Eritrea | 低所得国（Low income） |
+| エスワティニ | Eswatini | 低中所得国（Lower middle income） |
+| エチオピア | Ethiopia | 低所得国（Low income） |
+| フィジー | Fiji | 高中所得国（Upper middle income） |
+| ガボン | Gabon | 高中所得国（Upper middle income） |
+| ガンビア | Gambia | 低所得国（Low income） |
+| ジョージア | Georgia | 高中所得国（Upper middle income） |
+| ガーナ | Ghana | 低中所得国（Lower middle income） |
+| グレナダ | Grenada | 高中所得国（Upper middle income） |
+| グアテマラ | Guatemala | 高中所得国（Upper middle income） |
+| ギニア | Guinea | 低中所得国（Lower middle income） |
+| ギニアビサウ | Guinea-Bissau | 低所得国（Low income） |
+| ハイチ | Haiti | 低中所得国（Lower middle income） |
+| ホンジュラス | Honduras | 低中所得国（Lower middle income） |
+| インド | India | 低中所得国（Lower middle income） |
+| インドネシア | Indonesia | 高中所得国（Upper middle income） |
+| イラン | Iran | 高中所得国（Upper middle income） |
+| イラク | Iraq | 高中所得国（Upper middle income） |
+| ジャマイカ | Jamaica | 高中所得国（Upper middle income） |
+| ヨルダン | Jordan | 高中所得国（Upper middle income） |
+| カザフスタン | Kazakhstan | 高中所得国（Upper middle income） |
+| ケニア | Kenya | 低中所得国（Lower middle income） |
+| キリバス | Kiribati | 低中所得国（Lower middle income） |
+| 朝鮮民主主義人民共和国（北朝鮮） | Korea, Democratic People's Republic of | 低所得国（Low income） |
+| コソボ | Kosovo | 高中所得国（Upper middle income） |
+| キルギス | Kyrgyzstan | 低中所得国（Lower middle income） |
+| ラオス | Laos | 低中所得国（Lower middle income） |
+| レバノン | Lebanon | 低中所得国（Lower middle income） |
+| レソト | Lesotho | 低中所得国（Lower middle income） |
+| リベリア | Liberia | 低所得国（Low income） |
+| リビア | Libya | 高中所得国（Upper middle income） |
+| マダガスカル | Madagascar | 低所得国（Low income） |
+| マラウイ | Malawi | 低所得国（Low income） |
+| マレーシア | Malaysia | 高中所得国（Upper middle income） |
+| モルディブ | Maldives | 高中所得国（Upper middle income） |
+| マリ | Mali | 低所得国（Low income） |
+| マーシャル諸島 | Marshall Islands | 高中所得国（Upper middle income） |
+| モーリタニア | Mauritania | 低中所得国（Lower middle income） |
+| モーリシャス | Mauritius | 高中所得国（Upper middle income） |
+| メキシコ | Mexico | 高中所得国（Upper middle income） |
+| ミクロネシア連邦 | Micronesia, Federated States of | 高中所得国（Upper middle income） |
+| モルドバ | Moldova | 高中所得国（Upper middle income） |
+| モンゴル | Mongolia | 高中所得国（Upper middle income） |
+| モンテネグロ | Montenegro | 高中所得国（Upper middle income） |
+| モロッコ | Morocco | 低中所得国（Lower middle income） |
+| モザンビーク | Mozambique | 低所得国（Low income） |
+| ミャンマー | Myanmar | 低中所得国（Lower middle income） |
+| ナミビア | Namibia | 低中所得国（Lower middle income） |
+| ネパール | Nepal | 低中所得国（Lower middle income） |
+| ニカラグア | Nicaragua | 低中所得国（Lower middle income） |
+| ニジェール | Niger | 低所得国（Low income） |
+| ナイジェリア | Nigeria | 低中所得国（Lower middle income） |
+| 北マケドニア | North Macedonia | 高中所得国（Upper middle income） |
+| パキスタン | Pakistan | 低中所得国（Lower middle income） |
+| パプアニューギニア | Papua New Guinea | 低中所得国（Lower middle income） |
+| パラグアイ | Paraguay | 高中所得国（Upper middle income） |
+| ペルー | Peru | 高中所得国（Upper middle income） |
+| フィリピン | Philippines | 高中所得国（Upper middle income） |
+| ルワンダ | Rwanda | 低所得国（Low income） |
+| セントルシア | Saint Lucia | 高中所得国（Upper middle income） |
+| セントビンセント・グレナディーン | Saint Vincent and the Grenadines | 高中所得国（Upper middle income） |
+| サモア | Samoa | 高中所得国（Upper middle income） |
+| セネガル | Senegal | 低中所得国（Lower middle income） |
+| セルビア | Serbia | 高中所得国（Upper middle income） |
+| シエラレオネ | Sierra Leone | 低所得国（Low income） |
+| ソロモン諸島 | Solomon Islands | 低中所得国（Lower middle income） |
+| ソマリア | Somalia | 低所得国（Low income） |
+| 南アフリカ | South Africa | 高中所得国（Upper middle income） |
+| 南スーダン | South Sudan | 低所得国（Low income） |
+| スリランカ | Sri Lanka | 高中所得国（Upper middle income） |
+| スーダン | Sudan | 低所得国（Low income） |
+| スリナム | Suriname | 高中所得国（Upper middle income） |
+| シリア | Syria | 低所得国（Low income） |
+| サントメ・プリンシペ | São Tomé and Príncipe | 低中所得国（Lower middle income） |
+| タジキスタン | Tajikistan | 低中所得国（Lower middle income） |
+| タンザニア | Tanzania | 低中所得国（Lower middle income） |
+| タイ | Thailand | 高中所得国（Upper middle income） |
+| 東ティモール | Timor-Leste | 低中所得国（Lower middle income） |
+| トーゴ | Togo | 低中所得国（Lower middle income） |
+| トンガ | Tonga | 高中所得国（Upper middle income） |
+| チュニジア | Tunisia | 低中所得国（Lower middle income） |
+| トルクメニスタン | Turkmenistan | 高中所得国（Upper middle income） |
+| ツバル | Tuvalu | 高中所得国（Upper middle income） |
+| トルコ | Türkiye | 高中所得国（Upper middle income） |
+| ウガンダ | Uganda | 低所得国（Low income） |
+| ウクライナ | Ukraine | 高中所得国（Upper middle income） |
+| ウズベキスタン | Uzbekistan | 低中所得国（Lower middle income） |
+| バヌアツ | Vanuatu | 低中所得国（Lower middle income） |
+| ベネズエラ | Venezuela | 低中所得国（Lower middle income） |
+| ベトナム | Vietnam | 高中所得国（Upper middle income） |
+| ヨルダン川西岸・ガザ | West Bank and Gaza | 低中所得国（Lower middle income） |
+| イエメン | Yemen | 低所得国（Low income） |
+| ザンビア | Zambia | 低中所得国（Lower middle income） |
+| ジンバブエ | Zimbabwe | 低中所得国（Lower middle income） |

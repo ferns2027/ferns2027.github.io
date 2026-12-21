@@ -1,0 +1,145 @@
+---
+title: "Countries Eligible for the Developing-Country Fee"
+---
+
+Participants from the following countries are eligible for the **developing-country** registration fee. These are the countries classified as "Low income", "Lower middle income", or "Upper middle income" by the [World Bank](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups).
+
+Participants from countries and regions not listed here (for example, high-income economies such as Japan, Korea, and Taiwan) pay the regular fee.
+
+This list follows the World Bank classification for fiscal year 2027 (retrieved 2026-12-21; 131 countries and economies). The World Bank updates its classifications each July.
+
+[Back to Registration](registration.qmd)
+
+| Country / economy | World Bank income group |
+|---|---|
+| Afghanistan | Low income |
+| Albania | Upper middle income |
+| Algeria | Upper middle income |
+| Angola | Lower middle income |
+| Argentina | Upper middle income |
+| Armenia | Upper middle income |
+| Azerbaijan | Upper middle income |
+| Bangladesh | Lower middle income |
+| Belarus | Upper middle income |
+| Belize | Upper middle income |
+| Benin | Lower middle income |
+| Bhutan | Lower middle income |
+| Bolivia | Lower middle income |
+| Bosnia and Herzegovina | Upper middle income |
+| Botswana | Upper middle income |
+| Brazil | Upper middle income |
+| Burkina Faso | Low income |
+| Burundi | Low income |
+| Cabo Verde | Upper middle income |
+| Cambodia | Lower middle income |
+| Cameroon | Lower middle income |
+| Central African Republic | Low income |
+| Chad | Low income |
+| China | Upper middle income |
+| Colombia | Upper middle income |
+| Comoros | Lower middle income |
+| Congo, Democratic Republic of the | Low income |
+| Congo, Republic of the | Lower middle income |
+| Cuba | Upper middle income |
+| Côte d'Ivoire | Lower middle income |
+| Djibouti | Lower middle income |
+| Dominica | Upper middle income |
+| Dominican Republic | Upper middle income |
+| Ecuador | Upper middle income |
+| Egypt | Lower middle income |
+| El Salvador | Upper middle income |
+| Equatorial Guinea | Upper middle income |
+| Eritrea | Low income |
+| Eswatini | Lower middle income |
+| Ethiopia | Low income |
+| Fiji | Upper middle income |
+| Gabon | Upper middle income |
+| Gambia | Low income |
+| Georgia | Upper middle income |
+| Ghana | Lower middle income |
+| Grenada | Upper middle income |
+| Guatemala | Upper middle income |
+| Guinea | Lower middle income |
+| Guinea-Bissau | Low income |
+| Haiti | Lower middle income |
+| Honduras | Lower middle income |
+| India | Lower middle income |
+| Indonesia | Upper middle income |
+| Iran | Upper middle income |
+| Iraq | Upper middle income |
+| Jamaica | Upper middle income |
+| Jordan | Upper middle income |
+| Kazakhstan | Upper middle income |
+| Kenya | Lower middle income |
+| Kiribati | Lower middle income |
+| Korea, Democratic People's Republic of | Low income |
+| Kosovo | Upper middle income |
+| Kyrgyzstan | Lower middle income |
+| Laos | Lower middle income |
+| Lebanon | Lower middle income |
+| Lesotho | Lower middle income |
+| Liberia | Low income |
+| Libya | Upper middle income |
+| Madagascar | Low income |
+| Malawi | Low income |
+| Malaysia | Upper middle income |
+| Maldives | Upper middle income |
+| Mali | Low income |
+| Marshall Islands | Upper middle income |
+| Mauritania | Lower middle income |
+| Mauritius | Upper middle income |
+| Mexico | Upper middle income |
+| Micronesia, Federated States of | Upper middle income |
+| Moldova | Upper middle income |
+| Mongolia | Upper middle income |
+| Montenegro | Upper middle income |
+| Morocco | Lower middle income |
+| Mozambique | Low income |
+| Myanmar | Lower middle income |
+| Namibia | Lower middle income |
+| Nepal | Lower middle income |
+| Nicaragua | Lower middle income |
+| Niger | Low income |
+| Nigeria | Lower middle income |
+| North Macedonia | Upper middle income |
+| Pakistan | Lower middle income |
+| Papua New Guinea | Lower middle income |
+| Paraguay | Upper middle income |
+| Peru | Upper middle income |
+| Philippines | Upper middle income |
+| Rwanda | Low income |
+| Saint Lucia | Upper middle income |
+| Saint Vincent and the Grenadines | Upper middle income |
+| Samoa | Upper middle income |
+| Senegal | Lower middle income |
+| Serbia | Upper middle income |
+| Sierra Leone | Low income |
+| Solomon Islands | Lower middle income |
+| Somalia | Low income |
+| South Africa | Upper middle income |
+| South Sudan | Low income |
+| Sri Lanka | Upper middle income |
+| Sudan | Low income |
+| Suriname | Upper middle income |
+| Syria | Low income |
+| São Tomé and Príncipe | Lower middle income |
+| Tajikistan | Lower middle income |
+| Tanzania | Lower middle income |
+| Thailand | Upper middle income |
+| Timor-Leste | Lower middle income |
+| Togo | Lower middle income |
+| Tonga | Upper middle income |
+| Tunisia | Lower middle income |
+| Turkmenistan | Upper middle income |
+| Tuvalu | Upper middle income |
+| Türkiye | Upper middle income |
+| Uganda | Low income |
+| Ukraine | Upper middle income |
+| Uzbekistan | Lower middle income |
+| Vanuatu | Lower middle income |
+| Venezuela | Lower middle income |
+| Vietnam | Upper middle income |
+| West Bank and Gaza | Lower middle income |
+| Yemen | Low income |
+| Zambia | Lower middle income |
+| Zimbabwe | Lower middle income |
