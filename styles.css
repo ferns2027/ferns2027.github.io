@@ -13,6 +13,9 @@ body {
   background:
     radial-gradient(circle at 10% 10%, #f5faf6, #ffffff 40%),
     linear-gradient(180deg, #ffffff 0%, var(--mist) 100%);
+  background-color: var(--mist);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 a,
@@ -131,4 +134,31 @@ h3 {
   color: #cfd4d8;
   font-size: 0.9rem;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Dark mode (Quarto adds .quarto-dark to <body> when the toggle is on). */
+body.quarto-dark {
+  --fern-accent: #6fd44a;
+  --fern-accent-hover: #8fe56e;
+  --fern-deep: #a8d8b9;
+  --fern-mid: #7cc79a;
+  --ink: #e4ebe6;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 10%, #1d2b23, #121815 40%),
+    linear-gradient(180deg, #121815 0%, #17211b 100%);
+  background-color: #17211b;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.quarto-dark .navbar {
+  background-color: #17211b !important;
+}
+
+.quarto-dark #languages-links .dropdown-item:hover,
+.quarto-dark #languages-links .dropdown-item:focus,
+.quarto-dark #languages-links .dropdown-item:active,
+.quarto-dark #languages-links .dropdown-item.active {
+  color: #121815;
 }
