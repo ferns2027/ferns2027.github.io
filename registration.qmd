@@ -4,6 +4,8 @@ title: "Registration"
 
 ## Registration fees
 
+### General registration
+
 | Category | Fee |
 |---|---|
 | Regular | ¥25,000 |
@@ -12,7 +14,7 @@ title: "Registration"
 
 ^\*^ Countries classified as "Low income", "Lower middle income", or "Upper middle income" by the [World Bank](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups) as of December 21, 2026. See the [full list of eligible countries](developing-countries.qmd), which will not change even if the World Bank revises its classifications.
 
-The registration fee includes:
+The general registration fee includes:
 
 - Asian Pteridology Symposium on August 3
 - Welcome reception on the evening of August 3
@@ -22,6 +24,16 @@ The registration fee includes:
 - Lunch boxes on August 3, 5, 6, and 7
 
 The conference banquet on the evening of August 5 and the pre-conference field trip (July 31 -- August 2; dates tentative) are not included in the above registration fee. Details will be announced later.
+
+### Conference banquet
+
+- Venue: Central Hotel (1-minute walk from Yokosuka-Chuo Station)
+- Date and time: Thursday, August 5, 17:30--19:30
+
+| Category | Fee |
+|---|---|
+| Regular | ¥12,000 |
+| Student / Developing countries | ¥7,000 |
 
 ## Registration schedule
 
