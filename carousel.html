@@ -1,0 +1,20 @@
+<script>
+document.querySelectorAll(".carousel").forEach(function (c) {
+  var track = c.querySelector(".carousel-track");
+  [["prev", "\u2039"], ["next", "\u203a"]].forEach(function (b) {
+    var btn = document.createElement("button");
+    btn.className = "carousel-btn carousel-" + b[0];
+    btn.type = "button";
+    btn.setAttribute("aria-label", b[0] === "prev" ? "Previous" : "Next");
+    btn.textContent = b[1];
+    btn.addEventListener("click", function () {
+      var d = b[0] === "prev" ? -1 : 1;
+      var end = track.scrollLeft + d * track.clientWidth;
+      if (end < 0) end = track.scrollWidth;
+      if (end >= track.scrollWidth - 1) end = 0;
+      track.scrollTo({ left: end });
+    });
+    c.appendChild(btn);
+  });
+});
+</script>

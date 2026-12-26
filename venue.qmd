@@ -6,23 +6,37 @@ title-block-banner-color: white
 toc: true
 toc-depth: 2
 toc-title: "On this page"
+format:
+  html:
+    include-after-body: carousel.html
 ---
 
 ## Conference site
 
 The conference will be held at the [Yokosuka City Cultural Hall](https://yokosuka-bunka.info/), in Yokosuka, Kanagawa Prefecture, Japan.
 
-![Yokosuka City Cultural Hall, the conference venue](images/cultural-hall.jpg){fig-alt="Exterior of the Yokosuka City Cultural Hall"}
-
 Yokosuka is a port city [located about 50 km south of Tokyo](https://www.google.com/maps/place/Yokosuka+City+Culture+Hall/@35.2747754,139.6722186,17z/data=!3m1!4b1!4m6!3m5!1s0x60183ff36b0c146d:0xe4e0103f0c9977eb!8m2!3d35.2747754!4d139.6722186!16s%2Fg%2F1vhly46y?entry=ttu&g_ep=EgoyMDI2MDUxMS4wIKXMDSoASAFQAw%3D%3D).
 It is accessible by train from Haneda Airport (about 1.5 hr) or Narita Airport (about 2.5 hr).
+
+::: {.carousel}
+::: {.carousel-track}
+
+![Yokosuka City Cultural Hall, the conference venue](images/cultural-hall.jpg){fig-alt="Exterior of the Yokosuka City Cultural Hall"}
 
 ![Mikasa Park and the memorial ship Mikasa, Yokosuka](images/mikasa-park.jpg){fig-alt="Mikasa Park and the museum battleship Mikasa on Yokosuka harbor"}
 
 ![Verny Park, a waterfront park with roses and views of Yokosuka harbor](images/verny-park.jpg){fig-alt="Verny Park on the Yokosuka waterfront"}
 
-![*Athyrium yokoscense*, a fern whose specific epithet refers to Yokosuka](images/athyrium-yokoscense.jpg){fig-alt="A frond of the fern Athyrium yokoscense" width=50%}
+![*Athyrium yokoscense*, a fern whose specific epithet refers to Yokosuka](images/athyrium-yokoscense.jpg){fig-alt="A frond of the fern Athyrium yokoscense"}
 
+:::
+:::
+
+## Accommodation
+
+Central Hotel (2-8 Wakamatsu-cho, Yokosuka, Kanagawa), a 1-minute walk from Yokosuka-Chuo Station on the Keikyu Line, the nearest station to the conference venue, can be booked through the [booking page for conference participants](https://widgets.bokun.io/online-sales/6f89164d-5cbf-4467-9e41-cf4dd815312e/product-list/118528?page=1).
+
+There are other accommodations in Yokosuka and along the Keikyu Line, but they are expected to be crowded during the summer vacation season. We recommend booking early.
 
 ## Access
 
@@ -50,12 +64,6 @@ Buses going to the "Bunka Kaikan Mae" bus stop from JR Yokosuka station
 | ② | 須 5 | For “Nagai” |
 | ② | 須 8 | For “Misakiguchi Station” |
 | ② | 須 11 | For “YRP Center” |
-
-## Accommodation
-
-Central Hotel (2-8 Wakamatsu-cho, Yokosuka, Kanagawa), a 1-minute walk from Yokosuka-Chuo Station on the Keikyu Line, the nearest station to the conference venue, can be booked through the [booking page for conference participants](https://widgets.bokun.io/online-sales/6f89164d-5cbf-4467-9e41-cf4dd815312e/product-list/118528?page=1).
-
-There are other accommodations in Yokosuka and along the Keikyu Line, but they are expected to be crowded during the summer vacation season. We recommend booking early.
 
 ## Image credits
 

@@ -6,22 +6,36 @@ title-block-banner-color: white
 toc: true
 toc-depth: 2
 toc-title: "目次"
+format:
+  html:
+    include-after-body: carousel.html
 ---
 
 ## 会議会場
 
 会議は、神奈川県横須賀市にある[横須賀市文化会館](https://yokosuka-bunka.info/)で開催されます。
 
-![会議会場の横須賀市文化会館](images/cultural-hall.jpg){fig-alt="横須賀市文化会館の外観"}
-
 横須賀は港町で、[東京の南約50km](https://www.google.com/maps/place/Yokosuka+City+Culture+Hall/@35.2747754,139.6722186,17z/data=!3m1!4b1!4m6!3m5!1s0x60183ff36b0c146d:0xe4e0103f0c9977eb!8m2!3d35.2747754!4d139.6722186!16s%2Fg%2F1vhly46y?entry=ttu&g_ep=EgoyMDI2MDUxMS4wIKXMDSoASAFQAw%3D%3D)に位置しています。成田空港（約2.5時間）または羽田空港（約1.5時間）から電車でアクセスできます。
+
+::: {.carousel}
+::: {.carousel-track}
+
+![会議会場の横須賀市文化会館](images/cultural-hall.jpg){fig-alt="横須賀市文化会館の外観"}
 
 ![三笠公園と記念艦「三笠」（横須賀）](images/mikasa-park.jpg){fig-alt="横須賀港に面した三笠公園と記念艦三笠"}
 
 ![ヴェルニー公園：バラと横須賀港の眺めを楽しめる海沿いの公園](images/verny-park.jpg){fig-alt="横須賀の海沿いにあるヴェルニー公園"}
 
-![ヘビノネゴザ（*Athyrium yokoscense*）：学名は横須賀に由来](images/athyrium-yokoscense.jpg){fig-alt="ヘビノネゴザの葉" width=50%}
+![ヘビノネゴザ（*Athyrium yokoscense*）：学名は横須賀に由来](images/athyrium-yokoscense.jpg){fig-alt="ヘビノネゴザの葉"}
 
+:::
+:::
+
+## 宿泊
+
+国際会議会場の最寄り駅である京浜急行線横須賀中央駅から徒歩1分に位置するセントラルホテル（神奈川県横須賀市若松町2-8）を、[本会議参加者専用のページ](https://widgets.bokun.io/online-sales/6f89164d-5cbf-4467-9e41-cf4dd815312e/product-list/118528?page=1)から予約できます。
+
+横須賀市内および京浜急行線沿線には他にも宿泊施設がありますが、夏休み期間中のため混雑が予想されます。早めの予約をお勧めします。
 
 ## アクセス
 
@@ -49,12 +63,6 @@ JR横須賀駅から「文化会館前」バス停へ向かうバス
 | ② | 須 5 | 「永井」行き |
 | ② | 須 8 | 「三崎口駅」行き |
 | ② | 須 11 | 「YRPセンター」行き |
-
-## 宿泊
-
-国際会議会場の最寄り駅である京浜急行線横須賀中央駅から徒歩1分に位置するセントラルホテル（神奈川県横須賀市若松町2-8）を、[本会議参加者専用のページ](https://widgets.bokun.io/online-sales/6f89164d-5cbf-4467-9e41-cf4dd815312e/product-list/118528?page=1)から予約できます。
-
-横須賀市内および京浜急行線沿線には他にも宿泊施設がありますが、夏休み期間中のため混雑が予想されます。早めの予約をお勧めします。
 
 ## 画像クレジット
 
