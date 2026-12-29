@@ -8,6 +8,8 @@ website:
         text: 概要
       - href: venue.qmd
         text: 会場案内
+      - href: accommodation.qmd
+        text: 宿泊
       - href: program.qmd
         text: プログラム
       - href: registration.qmd
