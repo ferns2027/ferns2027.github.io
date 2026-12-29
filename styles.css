@@ -228,15 +228,7 @@ body.quarto-dark {
 .carousel-prev { left: 0.5rem; }
 .carousel-next { right: 0.5rem; }
 
-/* Keep each tab label on one line; Japanese needs tighter spacing below 1400px. */
+/* Keep each tab label on one line. */
 .navbar .navbar-nav .nav-link {
   white-space: nowrap;
-}
-
-@media (min-width: 1200px) and (max-width: 1399.98px) {
-  html[lang="ja"] .navbar .navbar-nav .nav-link {
-    padding-left: 0.3rem;
-    padding-right: 0.3rem;
-    font-size: 0.9rem;
-  }
 }

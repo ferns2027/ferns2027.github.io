@@ -3,10 +3,12 @@ website:
   navbar:
     collapse-below: xl
     left:
-      - href: index.qmd
-        text: ホーム
-      - href: about.qmd
-        text: 概要
+      - text: 概要
+        menu:
+          - href: about.qmd
+            text: 概要
+          - href: contact.qmd
+            text: お問い合わせ
       - href: venue.qmd
         text: 会場案内
       - href: accommodation.qmd
@@ -17,5 +19,3 @@ website:
         text: 参加登録
       - href: travel.qmd
         text: 交通案内
-      - href: contact.qmd
-        text: お問い合わせ
