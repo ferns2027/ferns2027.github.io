@@ -10,8 +10,12 @@ website:
         text: Venue
       - href: program.qmd
         text: Program
-      - href: excursion.qmd
-        text: Excursion
+      - text: Excursions
+        menu:
+          - href: pre-excursion.qmd
+            text: Pre-conference excursion
+          - href: excursion.qmd
+            text: One-day excursion
       - href: registration.qmd
         text: Registration
       - href: travel.qmd

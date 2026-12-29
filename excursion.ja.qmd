@@ -35,9 +35,9 @@ format:
 
 - 昼食は各自で持参してください。
 - 猛暑が予想されますので、十分な量の水分を持参してください。
-- [採集条件]
+- 地点によっては、採集許可の手続きや地元の了解が必要です。採集は許可された範囲に限り、詳細は後日お知らせします。
 
-## 観察できるシダ植物
+## 観察できそうなシダ植物
 
 | 和名 | 学名 |
 |---|---|
@@ -128,8 +128,6 @@ format:
 | ヒトツバ | *Pyrrosia lingua* (Thunb.) Farw. |
 | ミツデウラボシ | *Selliguea hastata* (Thunb.) Fraser-Jenk. |
 
-## 画像クレジット
-
-- 神武寺周辺の写真：Kaoru Yamamoto、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。
-
-画像はウェブ用にリサイズしています。
+::: {.photo-credits}
+神武寺周辺の写真：Kaoru Yamamoto、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。画像はウェブ用にリサイズしています。
+:::

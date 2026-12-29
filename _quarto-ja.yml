@@ -10,8 +10,12 @@ website:
         text: 会場案内
       - href: program.qmd
         text: プログラム
-      - href: excursion.qmd
-        text: エクスカーション
+      - text: エクスカーション
+        menu:
+          - href: pre-excursion.qmd
+            text: 会議前エクスカーション
+          - href: excursion.qmd
+            text: 日帰りエクスカーション
       - href: registration.qmd
         text: 参加登録
       - href: travel.qmd

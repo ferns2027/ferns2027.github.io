@@ -1,0 +1,82 @@
+---
+title: "Pre-conference Excursion"
+subtitle: "Ferns of the Tadami region, Fukushima Prefecture (July 31 -- August 2; dates tentative)"
+toc: true
+toc-depth: 2
+toc-title: "On this page"
+format:
+  html:
+    include-after-body: carousel.html
+---
+
+::: {.callout-note}
+This page is a **preliminary outline**. The exact route, schedule, and observation sites are still being decided and will be announced later. The excursion is **not** included in the registration fee (see [Registration](registration.qmd)).
+:::
+
+## Overview
+
+The pre-conference excursion (July 31 -- August 2, 2027; dates tentative) will visit the **Tadami** area ([map](https://www.google.com/maps/search/?api=1&query=%E5%8F%AA%E8%A6%8B%E7%94%BA%E3%80%81%E7%A6%8F%E5%B3%B6%E7%9C%8C)) in the mountains of Fukushima Prefecture, a region of heavy winter snowfall, beech forests, and clear mountain streams. Participants will stay in Tadami for the duration of the excursion and explore several sites in the surrounding mountains and valleys.
+
+Being in the mountains, Tadami should be somewhat cooler than the main conference site, a nice break from the summer heat of the Tokyo area.
+
+::: {.carousel}
+::: {.carousel-track}
+
+![Walking through forest with a fern-rich understory](images/tadami-beech-forest.jpg){fig-alt="Two people on a narrow path through a forest with many ferns"}
+
+![Mountains of the Tadami region](images/tadami-mountain.jpg){fig-alt="A steep, forested mountain with a deep gully"}
+
+![Mist in the valley below a mountain ridge](images/tadami-mist.jpg){fig-alt="Low cloud filling a valley in front of a mountain"}
+
+![A mountain stream running through a rocky gorge](images/tadami-gorge.jpg){fig-alt="White water flowing through a narrow rocky gorge"}
+
+![*Spicantopsis niponica* Nakai](images/tadami-ferns-rock.jpg){fig-alt="Narrow, once-pinnate fern fronds among fallen leaves and rocks"}
+
+![Fern 1: Ferns among the leaf litter](images/tadami-ferns-litter.jpg){fig-alt="Small ferns growing among wet fallen leaves"}
+
+![Fern 2: Ferns on the forest floor](images/tadami-fern-floor.jpg){fig-alt="Finely divided fern fronds seen from above"}
+
+![Fern 3: A fern frond in the forest](images/tadami-frond.jpg){fig-alt="A finely divided fern frond in front of broad leaves"}
+
+![Fern 4: A large clump of ferns](images/tadami-fern-fronds.jpg){fig-alt="Large pinnate fern fronds in bright light"}
+
+:::
+:::
+
+## Transportation
+
+- **Bus:** A chartered bus will be provided for the excursion.
+- **Distance from Tokyo:** Tadami is roughly 250--300 km from Tokyo (Haneda Airport), about 5--6 hours one way by bus (estimate; to be confirmed).
+- **Stops along the way:** We plan to make additional stops on the way there and back to see more ferns.
+
+## Please note
+
+- Please bring waterproof boots and rain gear.
+- Some sites require collecting permits or the consent of local communities. Plant collecting will be limited to what is permitted, and details will be announced.
+
+Further details on the itinerary, transportation, lodging, and fees will be announced later.
+
+## Ferns you are likely to see
+
+Species noted during a brief preliminary survey (names following [PPG II](https://pteridogroup.github.io/)):
+
+- *Arachniodes miqueliana* (Maxim. ex Franch. & Sav.) Ohwi
+- *Arachniodes mutica* (Franch. & Sav.) Ohwi
+- *Arachniodes standishii* (T.Moore) Ohwi
+- *Athyrium deltoidofrons* Makino
+- *Athyrium vidalii* (Franch. & Sav.) Nakai
+- *Dryopteris monticola* (Makino) C.Chr.
+- *Dryopteris sabaei* (Franch. & Sav.) C.Chr.
+- *Lepisorus annuifrons* (Makino) Ching
+- *Leptogramma mollissima* (Fisch. ex Kunze) Ching
+- *Osmunda japonica* Thunb.
+- *Plagiogyria matsumureana* (Makino) Makino
+- *Polypodium fauriei* Christ
+- *Polystichum retrosopaleaceum* (Kodama) Tagawa
+- *Polystichum tripteron* (Kunze) C.Presl
+- *Pteridium aquilinum* subsp. *japonicum* (Nakai) Á.Löve & D.Löve
+- *Spicantopsis niponica* Nakai
+
+::: {.photo-credits}
+Photos of Tadami: Harufumi Nishida, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Images were resized for web use.
+:::
