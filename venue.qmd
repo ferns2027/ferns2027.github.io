@@ -63,12 +63,11 @@ Buses going to the "Bunka Kaikan Mae" bus stop from JR Yokosuka station
 | ② | 須 8 | For “Misakiguchi Station” |
 | ② | 須 11 | For “YRP Center” |
 
-## Image credits
-
-- *Athyrium yokoscense*: Atsushi Ebihara, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- Yokosuka City Cultural Hall: [Ryo FUKAsawa](https://commons.wikimedia.org/wiki/File:%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8_Nov_18,_2012.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.
-- View from Chuo Park: [Quercus acuta](https://commons.wikimedia.org/wiki/File:Heiwa_Chuo_Park_-_06.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
-- Mikasa Park and museum ship: [Fritzmann2002](https://commons.wikimedia.org/wiki/File:Mikasa_park_and_museum_ship.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
-- Verny Park: [Dandy1022](https://commons.wikimedia.org/wiki/File:Verny_Park,_Yokosuka,_Japan.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
-
+::: {.photo-credits}
+*Athyrium yokoscense*: Atsushi Ebihara, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).\
+Yokosuka City Cultural Hall: [Ryo FUKAsawa](https://commons.wikimedia.org/wiki/File:%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8_Nov_18,_2012.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.\
+View from Chuo Park: [Quercus acuta](https://commons.wikimedia.org/wiki/File:Heiwa_Chuo_Park_-_06.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.\
+Mikasa Park and museum ship: [Fritzmann2002](https://commons.wikimedia.org/wiki/File:Mikasa_park_and_museum_ship.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.\
+Verny Park: [Dandy1022](https://commons.wikimedia.org/wiki/File:Verny_Park,_Yokosuka,_Japan.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.\
 Images were resized for web use.
+:::
