@@ -22,9 +22,9 @@ def banner(lang):
     message, link = TEXT[lang]
     url = LIVE_URL + ("/ja/" if lang == "ja" else "/")
     return (
-        '<div role="note" style="background:#ff1fb4;color:#000;font-weight:700;'
-        'text-align:center;padding:0.5rem 1rem;border-bottom:6px dashed #ffe600;">'
-        f'{message} <a href="{url}" style="color:#000;text-decoration:underline;">{link}</a></div>'
+        '<div role="note" style="background:#ffe69a;color:#1f2933;font-weight:600;'
+        'text-align:center;padding:0.5rem 1rem;border-bottom:2px solid #d9a400;">'
+        f'{message} <a href="{url}" style="color:#1f2933;text-decoration:underline;">{link}</a></div>'
     )
 
 
