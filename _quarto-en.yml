@@ -3,10 +3,12 @@ website:
   navbar:
     collapse-below: xl
     left:
-      - href: index.qmd
-        text: Home
-      - href: about.qmd
-        text: About
+      - text: About
+        menu:
+          - href: about.qmd
+            text: About
+          - href: contact.qmd
+            text: Contact
       - href: venue.qmd
         text: Venue
       - href: accommodation.qmd
@@ -23,5 +25,3 @@ website:
         text: Registration
       - href: travel.qmd
         text: Travel
-      - href: contact.qmd
-        text: Contact
