@@ -5,6 +5,8 @@ website:
     left:
       - text: 概要
         menu:
+          - href: index.qmd
+            text: ホーム
           - href: about.qmd
             text: 概要
           - href: contact.qmd
