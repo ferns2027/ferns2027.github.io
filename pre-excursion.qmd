@@ -1,6 +1,6 @@
 ---
 title: "Pre-conference Excursion"
-subtitle: "Ferns of the Tadami region, Fukushima Prefecture (July 31 -- August 2; dates tentative)"
+subtitle: "Ferns of the Tadami UNESCO Biosphere Reserve (July 31 -- August 2; dates tentative)"
 toc: true
 toc-depth: 2
 toc-title: "On this page"
@@ -15,16 +15,14 @@ This page is a **preliminary outline**. The exact route, schedule, and observati
 
 ## Overview
 
-The pre-conference excursion (July 31 -- August 2, 2027; dates tentative) will visit the **Tadami** area ([map](https://www.google.com/maps/search/?api=1&query=%E5%8F%AA%E8%A6%8B%E7%94%BA%E3%80%81%E7%A6%8F%E5%B3%B6%E7%9C%8C)) in the mountains of Fukushima Prefecture, a region of heavy winter snowfall, beech forests, and clear mountain streams. Participants will stay in Tadami for the duration of the excursion and explore several sites in the surrounding mountains and valleys.
-
-Being in the mountains, Tadami should be somewhat cooler than the main conference site, a nice break from the summer heat of the Tokyo area.
+The pre-conference excursion (July 31 -- August 2, 2027; dates tentative) will visit the [**Tadami UNESCO Biosphere Reserve**](https://www.unesco.org/en/mab/tadami) ([map](https://www.google.com/maps/search/?api=1&query=%E5%8F%AA%E8%A6%8B%E7%94%BA%E3%80%81%E7%A6%8F%E5%B3%B6%E7%9C%8C)), a mountain region of heavy winter snowfall, beech forests, and clear mountain streams. Participants will stay in Tadami for the duration of the excursion and explore several sites in the surrounding mountains and valleys.
 
 ::: {.carousel}
 ::: {.carousel-track}
 
 ![Walking through forest with a fern-rich understory](images/tadami-beech-forest.jpg){fig-alt="Two people on a narrow path through a forest with many ferns"}
 
-![Mountains of the Tadami region](images/tadami-mountain.jpg){fig-alt="A steep, forested mountain with a deep gully"}
+![Nivation (snow-erosion) landforms near Tadami: steep slopes scoured by avalanches](images/tadami-mountain.jpg){fig-alt="A steep, forested mountain with a deep gully"}
 
 ![Mist in the valley below a mountain ridge](images/tadami-mist.jpg){fig-alt="Low cloud filling a valley in front of a mountain"}
 
@@ -32,13 +30,15 @@ Being in the mountains, Tadami should be somewhat cooler than the main conferenc
 
 ![*Spicantopsis niponica* Nakai (endemic to Japan)](images/tadami-ferns-rock.jpg){fig-alt="Narrow, once-pinnate fern fronds among fallen leaves and rocks"}
 
-![Fern 1: Ferns among the leaf litter](images/tadami-ferns-litter.jpg){fig-alt="Small ferns growing among wet fallen leaves"}
+![*Athyrium deltoidofrons* Makino](images/tadami-frond.jpg){fig-alt="A finely divided fern frond in front of broad leaves"}
 
-![Fern 2: Ferns on the forest floor](images/tadami-fern-floor.jpg){fig-alt="Finely divided fern fronds seen from above"}
+![*Osmunda japonica* Thunb.](images/tadami-fern-fronds.jpg){fig-alt="Large pinnate fern fronds in bright light"}
 
-![Fern 3: A fern frond in the forest](images/tadami-frond.jpg){fig-alt="A finely divided fern frond in front of broad leaves"}
+![*Dryopteris sabaei* (Franch. & Sav.) C.Chr.](images/tadami-dryopteris-sabaei.jpg){fig-alt="Finely divided fern fronds spreading above fallen leaves"}
 
-![Fern 4: A large clump of ferns](images/tadami-fern-fronds.jpg){fig-alt="Large pinnate fern fronds in bright light"}
+![*Plagiogyria matsumureana* (Makino) Makino](images/tadami-plagiogyria.jpg){fig-alt="A fern with a rosette of once-pinnate fronds and upright narrow fertile fronds"}
+
+![*Lepisorus annuifrons* (Makino) Ching](images/tadami-lepisorus.jpg){fig-alt="Small strap-shaped ferns growing on a mossy tree branch, seen from below"}
 
 :::
 :::

@@ -1,6 +1,6 @@
 ---
 title: "会議前エクスカーション"
-subtitle: "福島県只見地域のシダ植物（7月31日～8月2日、日程は変更される可能性があります）"
+subtitle: "只見ユネスコエコパークのシダ植物（7月31日～8月2日、日程は変更される可能性があります）"
 toc: true
 toc-depth: 2
 toc-title: "目次"
@@ -15,16 +15,14 @@ format:
 
 ## 概要
 
-会議前エクスカーション（2027年7月31日～8月2日、日程は変更される可能性があります）では、福島県の山間部、**只見町**（[地図](https://www.google.com/maps/search/?api=1&query=%E5%8F%AA%E8%A6%8B%E7%94%BA%E3%80%81%E7%A6%8F%E5%B3%B6%E7%9C%8C)）周辺を訪れます。冬の豪雪、ブナ林、清らかな渓流で知られる地域です。期間中は只見に宿泊し、周辺の山や沢のいくつかの地点を訪れます。
-
-山間部にある只見は、会議の開催地（横須賀）よりも涼しく、夏の暑さからひと息つける環境です。
+会議前エクスカーション（2027年7月31日～8月2日、日程は変更される可能性があります）では、[**只見ユネスコエコパーク**](https://www.unesco.org/en/mab/tadami)（[地図](https://www.google.com/maps/search/?api=1&query=%E5%8F%AA%E8%A6%8B%E7%94%BA%E3%80%81%E7%A6%8F%E5%B3%B6%E7%9C%8C)）を訪れます。冬の豪雪、ブナ林、清らかな渓流で知られる地域です。期間中は只見に宿泊し、周辺の山や沢のいくつかの地点を訪れます。
 
 ::: {.carousel}
 ::: {.carousel-track}
 
 ![シダの茂る林の中を歩く](images/tadami-beech-forest.jpg){fig-alt="シダの多い林内の細い道を歩く2人"}
 
-![只見地域の山々](images/tadami-mountain.jpg){fig-alt="深い谷が刻まれた急峻な山"}
+![雪食地形が見られる只見周辺の山々](images/tadami-mountain.jpg){fig-alt="深い谷が刻まれた急峻な山"}
 
 ![山の尾根と谷にかかる霧](images/tadami-mist.jpg){fig-alt="山の手前の谷にたまる低い雲"}
 
@@ -32,13 +30,15 @@ format:
 
 ![シシガシラ（*Spicantopsis niponica* Nakai、日本固有種）](images/tadami-ferns-rock.jpg){fig-alt="落ち葉と岩の間に広がる細い単羽状のシダの葉"}
 
-![シダ1：落ち葉の中のシダ](images/tadami-ferns-litter.jpg){fig-alt="濡れた落ち葉の間に生える小さなシダ"}
+![サトメシダ（*Athyrium deltoidofrons* Makino）](images/tadami-frond.jpg){fig-alt="広い葉を背景にした細かく切れ込んだシダの葉"}
 
-![シダ2：林床のシダ](images/tadami-fern-floor.jpg){fig-alt="上から見た細かく切れ込んだシダの葉"}
+![ゼンマイ（*Osmunda japonica* Thunb.）](images/tadami-fern-fronds.jpg){fig-alt="大きな羽状のシダの葉"}
 
-![シダ3：林内のシダの葉](images/tadami-frond.jpg){fig-alt="広い葉を背景にした細かく切れ込んだシダの葉"}
+![ミヤマイタチシダ（*Dryopteris sabaei* (Franch. & Sav.) C.Chr.）](images/tadami-dryopteris-sabaei.jpg){fig-alt="落ち葉の上に広がる細かく切れ込んだシダの葉"}
 
-![シダ4：大きく茂るシダ](images/tadami-fern-fronds.jpg){fig-alt="大きな羽状のシダの葉"}
+![ヤマソテツ（*Plagiogyria matsumureana* (Makino) Makino）](images/tadami-plagiogyria.jpg){fig-alt="ロゼット状に広がる単羽状の葉と、直立する細い胞子葉"}
+
+![ホテイシダ（*Lepisorus annuifrons* (Makino) Ching）](images/tadami-lepisorus.jpg){fig-alt="苔むした木の枝に生える細長い葉の小さなシダを下から見た様子"}
 
 :::
 :::
