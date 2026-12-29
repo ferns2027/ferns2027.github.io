@@ -228,6 +228,13 @@ body.quarto-dark {
 .carousel-prev { left: 0.5rem; }
 .carousel-next { right: 0.5rem; }
 
+/* Photo credits in fine print at the bottom of a page. */
+.photo-credits {
+  margin-top: 3rem;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
 /* Keep each tab label on one line. */
 .navbar .navbar-nav .nav-link {
   white-space: nowrap;
