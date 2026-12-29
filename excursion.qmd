@@ -46,21 +46,21 @@ Names follow [PPG II](https://github.com/pteridogroup/ppg) (version 2.1.2), exce
 |:---|:------|
 | Lycopodiaceae | *Huperzia serrata* (Thunb.) Trevis. |
 | Selaginellaceae | *Selaginella involvens* (Sw.) Spring<br>*Selaginella nipponica* Franch. & Sav.<br>*Selaginella uncinata* (Desv.) Spring |
-| Ophioglossaceae | *Sceptridium japonicum* (Prantl) Lyon |
 | Equisetaceae | *Equisetum arvense* L. |
+| Ophioglossaceae | *Sceptridium japonicum* (Prantl) Lyon |
 | Osmundaceae | *Osmunda japonica* Thunb. |
 | Hymenophyllaceae | *Crepidomanes latealatum* (Bosch) Copel.<br>*Crepidomanes parvulum* (Poir.) Nivart, Senterre & Dubuisson<br>*Vandenboschia kalamocarpa* (Hayata) Ebihara × *V. nipponica* (Nakai) Ebihara × *V. striata* (D.Don) Ebihara<br>*Vandenboschia* ×*quelpaertensis* (Nakai) Ebihara<br>*Vandenboschia* ×*stenosiphon* (Christ) Copel. |
 | Gleicheniaceae | *Dicranopteris linearis* (Burm.f.) Underw.<br>*Diplopterygium glaucum* (Thunb. ex Houtt.) Nakai |
 | Lygodiaceae | *Lygodium japonicum* (Thunb.) Sw. |
 | Plagiogyriaceae | *Plagiogyria japonica* Nakai |
 | Lindsaeaceae | *Odontosoria chinensis* (L.) J.Sm. |
-| Dennstaedtiaceae | *Microlepia* ×*bipinnata* (Makino) Shimura<br>*Microlepia marginata* (Panz.) C.Chr.<br>*Microlepia pseudostrigosa* Makino |
 | Pteridaceae | *Adiantum capillus-veneris* L.<br>*Adiantum monochlamys* D.C.Eaton<br>*Coniogramme fauriei* Hieron.<br>*Coniogramme intermedia* Hieron.<br>*Coniogramme japonica* (Thunb.) Diels<br>*Onychium japonicum* (Thunb.) Kunze<br>*Pteris cretica* L.<br>*Pteris parkeri* hort.; Gard.Chr.<br>*Pteris semipinnata* L. |
+| Dennstaedtiaceae | *Microlepia* ×*bipinnata* (Makino) Shimura<br>*Microlepia marginata* (Panz.) C.Chr.<br>*Microlepia pseudostrigosa* Makino |
 | Aspleniaceae | *Asplenium ruprechtii* Sa.Kurata<br>*Hymenasplenium hondoense* (N.Murak. & Hatan.) Nakaike |
 | Thelypteridaceae | *Amauropelta glanduligera* (Kunze) Y.H.Chang<br>*Christella acuminata* (Houtt.) Holttum<br>*Leptogramma mollissima* (Fisch. ex Kunze) Ching<br>*Macrothelypteris oligophlebia* (Baker) Ching<br>*Macrothelypteris viridifrons* (Tagawa) Ching<br>*Phegopteris decursive-pinnata* Fée |
+| Athyriaceae | *Anisocampium niponicum* (Mett.) Yea C.Liu, W.L.Chiou & M.Kato<br>*Athyrium yokoscense* (Franch. & Sav.) Christ<br>*Deparia dimorphophylla* (Koidz.) M.Kato<br>*Deparia japonica* (Thunb.) M.Kato<br>*Deparia lancea* (Thunb.) Fraser-Jenk.<br>*Deparia* ×*musashiensis* (H.Ohba) Seriz.<br>*Deparia petersenii* (Kunze) M.Kato<br>*Deparia pycnosora* var. *albosquamata* M.Kato<br>*Deparia tomitaroana* (Masam.) R.Sano<br>*Diplazium wichurae* (Mett.) Diels |
 | Onocleaceae | *Onoclea sensibilis* var. *interrupta* Maxim.<br>*Pentarhizidium orientale* (Hook.) Hayata |
 | Blechnaceae | *Woodwardia orientalis* (Sw.) Sw. |
-| Athyriaceae | *Anisocampium niponicum* (Mett.) Yea C.Liu, W.L.Chiou & M.Kato<br>*Athyrium yokoscense* (Franch. & Sav.) Christ<br>*Deparia dimorphophylla* (Koidz.) M.Kato<br>*Deparia japonica* (Thunb.) M.Kato<br>*Deparia lancea* (Thunb.) Fraser-Jenk.<br>*Deparia* ×*musashiensis* (H.Ohba) Seriz.<br>*Deparia petersenii* (Kunze) M.Kato<br>*Deparia pycnosora* var. *albosquamata* M.Kato<br>*Deparia tomitaroana* (Masam.) R.Sano<br>*Diplazium wichurae* (Mett.) Diels |
 | Dryopteridaceae | *Arachniodes carvifolia* (Kunze) Ching<br>*Arachniodes cornucervi* (D.Don) Fraser-Jenk.<br>*Arachniodes* ×*jinmujiensis* Nakaike, nom. nud.<br>*Arachniodes rhomboidea* (Wall. ex Mett.) Ching<br>*Arachniodes simplicior* (Makino) Ohwi<br>*Arachniodes standishii* (T.Moore) Ohwi<br>*Cyrtomium caryotideum* (Wall. ex Hook. & Grev.) C.Presl<br>*Cyrtomium devexiscapulae* (Koidz.) Ching<br>*Cyrtomium falcatum* (L.f.) C.Presl subsp. *falcatum*<br>*Cyrtomium fortunei* J.Sm.<br>*Cyrtomium laetevirens* (Hiyama) Nakaike<br>*Dryopteris bissetiana* (Baker) C.Chr.<br>*Dryopteris caudipinna* Nakai<br>*Dryopteris erythrosora* (D.C.Eaton) Kuntze<br>*Dryopteris erythrovaria* K.Hori & N.Murak.<br>*Dryopteris immixta* Ching<br>*Dryopteris* ×*izuoshimensis* A.Yamam. et Nakaike, nom. nud.<br>*Dryopteris lacera* (Thunb.) Kuntze<br>*Dryopteris* ×*mituii* Seriz.<br>*Dryopteris nipponensis* Koidz.<br>*Dryopteris sacrosancta* Koidz.<br>*Dryopteris uniformis* (Makino) Makino<br>*Polystichum* ×*anceps* Sa.Kurata<br>*Polystichum fibrillosopaleaceum* (Kodama) Tagawa<br>*Polystichum lepidocaulon* (Hook.) J.Sm.<br>*Polystichum longifrons* Sa.Kurata<br>*Polystichum* ×*miuranum* Sa.Kurata<br>*Polystichum* ×*ohtanii* Sa.Kurata<br>*Polystichum polyblepharon* (Roem. ex Kunze) C.Presl<br>*Polystichum tripteron* (Kunze) C.Presl<br>*Polystichum tsus-simense* (Hook.) J.Sm. |
 | Polypodiaceae | *Lepisorus ensatus* (Thunb.) C.F.Zhao, R.Wei & X.C.Zhang<br>*Lepisorus microphyllus* (C.Presl) Ebihara & T.Fujiw.<br>*Lepisorus thunbergianus* (Kaulf.) Ching<br>*Pyrrosia lingua* (Thunb.) Farw.<br>*Selliguea hastata* (Thunb.) Fraser-Jenk. |
 :::

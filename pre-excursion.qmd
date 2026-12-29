@@ -67,8 +67,8 @@ Species noted during a brief preliminary survey (names following [PPG II](https:
 | Plagiogyriaceae | *Plagiogyria matsumureana* (Makino) Makino |
 | Dennstaedtiaceae | *Pteridium aquilinum* subsp. *japonicum* (Nakai) Á.Löve & D.Löve |
 | Thelypteridaceae | *Leptogramma mollissima* (Fisch. ex Kunze) Ching |
-| Blechnaceae | *Spicantopsis niponica* Nakai (endemic to Japan) |
 | Athyriaceae | *Athyrium deltoidofrons* Makino<br>*Athyrium vidalii* (Franch. & Sav.) Nakai |
+| Blechnaceae | *Spicantopsis niponica* Nakai (endemic to Japan) |
 | Dryopteridaceae | *Arachniodes miqueliana* (Maxim. ex Franch. & Sav.) Ohwi<br>*Arachniodes mutica* (Franch. & Sav.) Ohwi<br>*Arachniodes standishii* (T.Moore) Ohwi<br>*Dryopteris monticola* (Makino) C.Chr.<br>*Dryopteris sabaei* (Franch. & Sav.) C.Chr.<br>*Polystichum retrosopaleaceum* (Kodama) Tagawa<br>*Polystichum tripteron* (Kunze) C.Presl |
 | Polypodiaceae | *Lepisorus annuifrons* (Makino) Ching<br>*Polypodium fauriei* Christ |
 :::
