@@ -10,6 +10,30 @@ normalize_site_url <- function(url) {
   sub("/+$", "", url)
 }
 
+# Workaround for babelquarto (websites only): its hreflang tags point to
+# e.g. /ja/about.ja.html, but the rendered page is /ja/about.html.
+fix_hreflang_links <- function(site_dir = "_site") {
+  pages <- list.files(
+    site_dir,
+    pattern = "[.]html$",
+    recursive = TRUE,
+    full.names = TRUE
+  )
+
+  for (page in pages) {
+    html <- readLines(page, warn = FALSE, encoding = "UTF-8")
+    fixed <- sub(
+      '(<link rel="alternate" hreflang="([^"]+)" href="[^"]*)[.]\\2[.]html"',
+      '\\1.html"',
+      html,
+      perl = TRUE
+    )
+    if (!identical(html, fixed)) {
+      writeLines(fixed, page, useBytes = TRUE)
+    }
+  }
+}
+
 main <- function() {
   if (!requireNamespace("babelquarto", quietly = TRUE)) {
     stop(
@@ -30,6 +54,8 @@ main <- function() {
     message("Rendering without explicit site_url (local preview mode).")
     babelquarto::render_website(project_path = ".")
   }
+
+  fix_hreflang_links()
 }
 
 main()
