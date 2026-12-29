@@ -8,6 +8,8 @@ website:
         text: About
       - href: venue.qmd
         text: Venue
+      - href: accommodation.qmd
+        text: Accommodation
       - href: program.qmd
         text: Program
       - text: Excursions

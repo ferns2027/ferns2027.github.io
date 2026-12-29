@@ -41,3 +41,7 @@ The conference banquet on the evening of August 5 and the pre-conference field t
 - Registration deadline: May 30, 2027
 
 Further details, including the registration form, will be posted here later.
+
+## Accommodation
+
+See [Accommodation](accommodation.qmd) for hotel information, including the booking page for conference participants.
