@@ -6,3 +6,4 @@ local/
 
 /.quarto/
 **/*.quarto_ipynb
+.wrangler/

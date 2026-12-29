@@ -1,0 +1,58 @@
+name: Draft Preview
+
+# Publishes every non-main branch to a temporary Cloudflare Pages URL:
+# https://<branch>.ferns2027-preview.pages.dev
+# The live site is only deployed from main (see deploy.yml).
+on:
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: preview-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    if: github.ref != 'refs/heads/main'
+    # Keep the build steps in step with deploy.yml.
+    runs-on: ubuntu-24.04
+    env:
+      RSPM: https://packagemanager.posit.co/cran/latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Setup R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.5.3"
+
+      - name: Restore R dependencies from renv
+        uses: r-lib/actions/setup-renv@v2
+        with:
+          cache-version: 1
+
+      # BABELQUARTO_CI_URL is left unset so that language links are
+      # root-relative and work at any preview address.
+      - name: Render multilingual website
+        run: Rscript scripts/render_site.R
+
+      - name: Deploy preview to Cloudflare Pages
+        id: deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy _site --project-name=ferns2027-preview --branch=${{ github.ref_name }}
+
+      - name: Show preview address
+        env:
+          URL: ${{ steps.deploy.outputs.pages-deployment-alias-url || steps.deploy.outputs.deployment-url }}
+        run: echo "Draft preview - $URL" >> "$GITHUB_STEP_SUMMARY"

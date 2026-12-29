@@ -67,6 +67,41 @@ GitHub Pages remains the site origin.
 3. GitHub Actions renders and deploys to GitHub Pages.
 4. Cloudflare serves the custom domain in front of GitHub Pages.
 
+## Draft previews
+
+To share a draft before it goes live, push it to any branch other than `main`:
+
+```bash
+git switch -c my-draft
+# edit and commit
+git push -u origin my-draft
+```
+
+GitHub Actions publishes it to `https://my-draft.ferns2027-preview.pages.dev`
+(workflow file: `.github/workflows/preview.yml`). The exact address is shown in
+the workflow run summary. Later pushes to the branch update the same address.
+Merge into `main` to publish.
+
+Anyone with the address can see a draft, and this repository is public.
+
+One-time setup:
+
+1. Create the Cloudflare Pages project:
+
+   ```bash
+   npx wrangler login
+   npx wrangler pages project create ferns2027-preview --production-branch=main
+   ```
+
+2. In the Cloudflare dashboard, create an API token with the
+   `Account > Cloudflare Pages > Edit` permission.
+3. Add it to GitHub, along with the account ID shown by `npx wrangler whoami`:
+
+   ```bash
+   gh secret set CLOUDFLARE_API_TOKEN
+   gh secret set CLOUDFLARE_ACCOUNT_ID
+   ```
+
 ## Offline Rendering
 
 Build offline English and Japanese HTML packets plus PDFs from source content.
