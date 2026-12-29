@@ -5,6 +5,8 @@ website:
     left:
       - text: About
         menu:
+          - href: index.qmd
+            text: Home
           - href: about.qmd
             text: About
           - href: contact.qmd
