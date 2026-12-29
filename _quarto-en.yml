@@ -10,6 +10,8 @@ website:
         text: Venue
       - href: program.qmd
         text: Program
+      - href: excursion.qmd
+        text: Excursion
       - href: registration.qmd
         text: Registration
       - href: travel.qmd

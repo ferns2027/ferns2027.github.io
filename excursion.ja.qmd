@@ -1,0 +1,135 @@
+---
+title: "日帰りエクスカーション"
+subtitle: "神武寺周辺のシダ植物（8月4日）"
+toc: true
+toc-depth: 2
+toc-title: "目次"
+format:
+  html:
+    include-after-body: carousel.html
+---
+
+## 概要
+
+日帰りエクスカーション（2027年8月4日）では、国際会議会場から直線距離で約7km離れた場所に位置する逗子市神武寺周辺の社寺林を、日本シダの会と合同で訪れます。公共交通機関で訪れやすいこの一帯は、古くから多くのシダが観察され、80種以上が記録されています。また、いくつかの種のタイプ産地としても知られています。標高約130 mの常緑広葉樹に覆われた丘陵地で、露出した岩壁もあり、約3kmのコースを歩く間にさまざまな生育環境を観察できます。
+
+::: {.carousel}
+::: {.carousel-track}
+
+![神武寺周辺の道](images/jinmuji-approach.jpg){fig-alt="木々に囲まれた石の多い坂道を歩く参加者"}
+
+![シダの茂る林内の道](images/jinmuji-trail.jpg){fig-alt="シダに覆われた林内の道を登る一行"}
+
+![シダに覆われた岩壁での観察](images/jinmuji-rock-face.jpg){fig-alt="岩壁に手を伸ばしてシダを観察する人"}
+
+![神武寺への道標](images/jinmuji-signpost.jpg){fig-alt="神武寺の方向を示す道標"}
+
+:::
+:::
+
+## 交通
+
+公共交通機関を利用します。交通費は各自でご負担ください。集合時間・場所は改めてお知らせします。
+
+## 注意事項
+
+- 昼食は各自で持参してください。
+- 猛暑が予想されますので、十分な量の水分を持参してください。
+- [採集条件]
+
+## 観察できるシダ植物
+
+| 和名 | 学名 |
+|---|---|
+| トウゲシバ | *Huperzia serrata* (Thunb.) Trevis. |
+| カタヒバ | *Selaginella involvens* (Sw.) Spring |
+| タチクラマゴケ | *Selaginella nipponica* Franch. et Sav. |
+| コンテリクラマゴケ | *Selaginella uncinata* (Desv. ex Poir.) Spring |
+| オオハナワラビ | *Sceptridium japonicum* (Prantl) Lyon |
+| スギナ | *Equisetum arvense* L. |
+| ゼンマイ | *Osmunda japonica* Thunb. |
+| アオホラゴケ | *Crepidomanes latealatum* (Bosch) Copel. |
+| ウチワゴケ | *Crepidomanes minutum* (Blume) K.Iwats. |
+| アイハイホラゴケ | *Vandenboschia kalamocarpa* (Hayata) Ebihara × *V. nipponica* (Nakai) Ebihara × *V. striata* (D.Don) Ebihara |
+| セイタカホラゴケ | *Vandenboschia* ×*quelpaertensis* (Nakai) Ebihara |
+| コハイホラゴケ | *Vandenboschia* ×*stenosiphon* (H.Christ) Copel. |
+| コシダ | *Dicranopteris linearis* (Burm.f.) Underw. |
+| ウラジロ | *Diplopterygium glaucum* (Houtt.) Nakai |
+| カニクサ | *Lygodium japonicum* (Thunb.) Sw. |
+| キジノオシダ | *Plagiogyria japonica* Nakai var. *japonica* |
+| ホラシノブ | *Odontosoria chinensis* (L.) J.Sm. |
+| フモトシダ | *Microlepia marginata* (Panz.) C.Chr. |
+| フモトカグマ | *Microlepia pseudostrigosa* Makino |
+| クジャクフモトシダ | *Microlepia* ×*bipinnata* (Makino) Shimura |
+| ホウライシダ | *Adiantum capillus-veneris* L. |
+| ハコネシダ | *Adiantum monochlamys* D.C.Eaton |
+| イワガネゼンマイ | *Coniogramme intermedia* Hieron. |
+| イワガネソウ | *Coniogramme japonica* (Thunb.) Diels |
+| イヌイワガネソウ | *Coniogramme* ×*fauriei* Hieron. |
+| タチシノブ | *Onychium japonicum* (Thunb.) Kunze |
+| オオバノイノモトソウ | *Pteris cretica* L. |
+| マツサカシダ | *Pteris nipponica* W.C.Shieh |
+| アマクサシダ | *Pteris semipinnata* L. |
+| クモノスシダ | *Asplenium ruprechtii* |
+| ホウビシダ | *Hymenasplenium hondoense* (N.Murak. et Hatan.) Nakaike |
+| ヒメワラビ | *Macrothelypteris torresiana* (Gaudich.) Ching var. *calvata* (Baker) Holttum |
+| ミドリヒメワラビ | *Macrothelypteris viridifrons* (Tagawa) Ching |
+| ゲジゲジシダ（広義） | *Phegopteris decursive-pinnata* (H.C.Hall) Fée |
+| ホシダ | *Thelypteris acuminata* (Houtt.) C.V.Morton |
+| ハシゴシダ | *Thelypteris glanduligera* (Kunze) Ching |
+| ミゾシダ | *Thelypteris pozoi* (Lag.) C.V.Morton subsp. *mollissima* (Fisch. ex Kunze) C.V.Morton |
+| イヌガンソク | *Onoclea orientalis* (Hook.) Hook. |
+| コウヤワラビ | *Onoclea sensibilis* L. var. *interrupta* Maxim. |
+| コモチシダ | *Woodwardia orientalis* Sw. |
+| イヌワラビ | *Anisocampium niponicum* (Mett.) Y.C.Liu, W.L.Chiou et M.Kato |
+| ヘビノネゴザ | *Athyrium yokoscense* (Franch. et Sav.) H.Christ |
+| セイタカシケシダ | *Deparia dimorphophylla* (Koidz.) M.Kato |
+| シケシダ | *Deparia japonica* (Thunb.) M.Kato |
+| ヘラシダ | *Deparia lancea* (Thunb.) Fraser-Jenk. |
+| ナチシケシダ | *Deparia petersenii* (Kunze) M.Kato var. *petersenii* |
+| ハクモウイノデ | *Deparia pycnosora* (H.Christ) M.Kato var. *albosquamata* M.Kato |
+| ムサシシケシダ | *Deparia* ×*musashiensis* (H.Ohba) Seriz. |
+| ノコギリヘラシダ | *Deparia* ×*tomitaroana* (Masam.) R.Sano |
+| ノコギリシダ | *Diplazium wichurae* (Mett.) Diels var. *wichurae* |
+| オオカナワラビ | *Arachniodes amabilis* (Blume) Tindale var. *fimbriata* K.Iwats. |
+| ホソバカナワラビ | *Arachniodes exilis* (Hance) Ching |
+| ハカタシダ | *Arachniodes simplicior* (Makino) Ohwi |
+| コバノカナワラビ | *Arachniodes sporadosora* (Kunze) Nakaike |
+| リョウメンシダ | *Arachniodes standishii* (T.Moore) Ohwi |
+| ジンムジカナワラビ | *Arachniodes* ×*jinmujiensis* Nakaike, nom. nud. |
+| メヤブソテツ | *Cyrtomium caryotideum* (Wall. ex Hook. et Grev.) C.Presl |
+| ナガバヤブソテツ | *Cyrtomium devexiscapulae* (Koidz.) Ching |
+| オニヤブソテツ | *Cyrtomium falcatum* (L.f.) C.Presl subsp. *falcatum* |
+| ヤブソテツ | *Cyrtomium fortunei* J.Sm. |
+| テリハヤブソテツ | *Cyrtomium laetevirens* (Hiyama) Nakaike |
+| ヤマイタチシダ | *Dryopteris bissetiana* (Baker) C.Chr. |
+| ハチジョウベニシダ | *Dryopteris caudipinna* Nakai |
+| ベニシダ | *Dryopteris erythrosora* (D.C.Eaton) Kuntze |
+| ベニオオイタチシダ | *Dryopteris erythrovaria* K.Hori et N.Murak. |
+| オオイタチシダ | *Dryopteris hikonensis* (H.Itô) Nakaike |
+| クマワラビ | *Dryopteris lacera* (Thunb.) Kuntze |
+| トウゴクシダ | *Dryopteris nipponensis* Koidz. |
+| ヒメイタチシダ | *Dryopteris sacrosancta* Koidz. |
+| オクマワラビ | *Dryopteris uniformis* (Makino) Makino |
+| オオシマベニシダ | *Dryopteris* ×*izuoshimensis* A.Yamam. et Nakaike, nom. nud. |
+| アイノコクマワラビ | *Dryopteris* ×*mituii* Seriz. |
+| アスカイノデ | *Polystichum fibrillosopaleaceum* (Kodama) Tagawa |
+| オリヅルシダ | *Polystichum lepidocaulon* (Hook.) J.Sm. |
+| アイアスカイノデ | *Polystichum longifrons* Sa.Kurata |
+| イノデ | *Polystichum polyblepharon* (Roem. ex Kunze) C.Presl |
+| ジュウモンジシダ | *Polystichum tripteron* (Kunze) C.Presl |
+| ヒメカナワラビ | *Polystichum tsus-simense* (Hook.) J.Sm. |
+| ドウリョウイノデ | *Polystichum* ×*anceps* Sa.Kurata |
+| ミウライノデ | *Polystichum* ×*miuranum* Sa.Kurata |
+| オオタニイノデ | *Polystichum* ×*ohtanii* Sa.Kurata |
+| マメヅタ | *Lemmaphyllum microphyllum* C.Presl |
+| ノキシノブ | *Lepisorus thunbergianus* (Kaulf.) Ching |
+| クリハラン | *Neolepisorus ensatus* (Thunb.) Ching |
+| ヒトツバ | *Pyrrosia lingua* (Thunb.) Farw. |
+| ミツデウラボシ | *Selliguea hastata* (Thunb.) Fraser-Jenk. |
+
+## 画像クレジット
+
+- 神武寺周辺の写真：Kaoru Yamamoto、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。
+
+画像はウェブ用にリサイズしています。
