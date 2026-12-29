@@ -39,7 +39,7 @@ We will travel by public transportation. Participants pay their own fares. The m
 
 ## Ferns you are likely to see
 
-Names follow [PPG II](https://github.com/pteridogroup/ppg) (version 2.1.2), except those marked *nom. nud.*, which PPG does not list.
+Names follow [PPG II](https://github.com/pteridogroup/ppg) (version 2.1.2), except those marked *nom. nud.*
 
 ::: {.family-table}
 | Family | Scientific name |
