@@ -2,7 +2,7 @@
 title: "The 6th International Pteridological Congress: Transformative Pteridology"
 ---
 
-**The 6th International Pteridological Congress: *Transformative Pteridology*** will be held in **Yokosuka, Japan from August 3-7, 2027** and bring pteridologists together from around the world to share their latest research and findings on the biology of ferns and lycophytes.
+**The 6th International Pteridological Congress: *Transformative Pteridology*** will be held in **[Yokosuka, Japan](venue.qmd) from August 3-7, 2027** and bring pteridologists together from around the world to share their latest research and findings on the biology of ferns and lycophytes.
 The conference will feature keynote lectures, oral presentations, poster sessions, and excursions to explore the rich diversity of ferns and lycophytes in Japan. 
 
 The conference will also be held in tandem with the **Asian Fern Symposium**.
