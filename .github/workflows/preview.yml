@@ -44,6 +44,10 @@ jobs:
       - name: Render multilingual website
         run: Rscript scripts/render_site.R
 
+      # Preview only: deploy.yml does not run this step.
+      - name: Mark pages as a preview
+        run: python3 scripts/add_preview_banner.py _site
+
       - name: Deploy preview to Cloudflare Pages
         id: deploy
         uses: cloudflare/wrangler-action@v3
