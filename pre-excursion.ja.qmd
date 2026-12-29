@@ -30,7 +30,7 @@ format:
 
 ![岩の渓谷を流れる沢](images/tadami-gorge.jpg){fig-alt="狭い岩の間を白く流れる水"}
 
-![シシガシラ（*Spicantopsis niponica* Nakai）](images/tadami-ferns-rock.jpg){fig-alt="落ち葉と岩の間に広がる細い単羽状のシダの葉"}
+![シシガシラ（*Spicantopsis niponica* Nakai、日本固有種）](images/tadami-ferns-rock.jpg){fig-alt="落ち葉と岩の間に広がる細い単羽状のシダの葉"}
 
 ![シダ1：落ち葉の中のシダ](images/tadami-ferns-litter.jpg){fig-alt="濡れた落ち葉の間に生える小さなシダ"}
 
@@ -68,7 +68,7 @@ format:
 - シノブカグマ
 - サトメシダ
 - ミヤマイタチシダ
-- シシガシラ
+- シシガシラ（日本固有種）
 - ゼンマイ
 - ワラビ
 - ジュウモンジシダ

@@ -30,7 +30,7 @@ Being in the mountains, Tadami should be somewhat cooler than the main conferenc
 
 ![A mountain stream running through a rocky gorge](images/tadami-gorge.jpg){fig-alt="White water flowing through a narrow rocky gorge"}
 
-![*Spicantopsis niponica* Nakai](images/tadami-ferns-rock.jpg){fig-alt="Narrow, once-pinnate fern fronds among fallen leaves and rocks"}
+![*Spicantopsis niponica* Nakai (endemic to Japan)](images/tadami-ferns-rock.jpg){fig-alt="Narrow, once-pinnate fern fronds among fallen leaves and rocks"}
 
 ![Fern 1: Ferns among the leaf litter](images/tadami-ferns-litter.jpg){fig-alt="Small ferns growing among wet fallen leaves"}
 
@@ -60,22 +60,18 @@ Further details on the itinerary, transportation, lodging, and fees will be anno
 
 Species noted during a brief preliminary survey (names following [PPG II](https://pteridogroup.github.io/)):
 
-- *Arachniodes miqueliana* (Maxim. ex Franch. & Sav.) Ohwi
-- *Arachniodes mutica* (Franch. & Sav.) Ohwi
-- *Arachniodes standishii* (T.Moore) Ohwi
-- *Athyrium deltoidofrons* Makino
-- *Athyrium vidalii* (Franch. & Sav.) Nakai
-- *Dryopteris monticola* (Makino) C.Chr.
-- *Dryopteris sabaei* (Franch. & Sav.) C.Chr.
-- *Lepisorus annuifrons* (Makino) Ching
-- *Leptogramma mollissima* (Fisch. ex Kunze) Ching
-- *Osmunda japonica* Thunb.
-- *Plagiogyria matsumureana* (Makino) Makino
-- *Polypodium fauriei* Christ
-- *Polystichum retrosopaleaceum* (Kodama) Tagawa
-- *Polystichum tripteron* (Kunze) C.Presl
-- *Pteridium aquilinum* subsp. *japonicum* (Nakai) Á.Löve & D.Löve
-- *Spicantopsis niponica* Nakai
+::: {.family-table}
+| Family | Scientific name |
+|:---|:------|
+| Osmundaceae | *Osmunda japonica* Thunb. |
+| Plagiogyriaceae | *Plagiogyria matsumureana* (Makino) Makino |
+| Dennstaedtiaceae | *Pteridium aquilinum* subsp. *japonicum* (Nakai) Á.Löve & D.Löve |
+| Thelypteridaceae | *Leptogramma mollissima* (Fisch. ex Kunze) Ching |
+| Blechnaceae | *Spicantopsis niponica* Nakai (endemic to Japan) |
+| Athyriaceae | *Athyrium deltoidofrons* Makino<br>*Athyrium vidalii* (Franch. & Sav.) Nakai |
+| Dryopteridaceae | *Arachniodes miqueliana* (Maxim. ex Franch. & Sav.) Ohwi<br>*Arachniodes mutica* (Franch. & Sav.) Ohwi<br>*Arachniodes standishii* (T.Moore) Ohwi<br>*Dryopteris monticola* (Makino) C.Chr.<br>*Dryopteris sabaei* (Franch. & Sav.) C.Chr.<br>*Polystichum retrosopaleaceum* (Kodama) Tagawa<br>*Polystichum tripteron* (Kunze) C.Presl |
+| Polypodiaceae | *Lepisorus annuifrons* (Makino) Ching<br>*Polypodium fauriei* Christ |
+:::
 
 ::: {.photo-credits}
 Photos of Tadami: Harufumi Nishida, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Images were resized for web use.
