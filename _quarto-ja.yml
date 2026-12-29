@@ -1,6 +1,7 @@
 website:
   title: "国際シダ学会議 2027"
   navbar:
+    collapse-below: xl
     left:
       - href: index.qmd
         text: ホーム
