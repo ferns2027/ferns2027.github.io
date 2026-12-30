@@ -101,7 +101,7 @@ format:
 
 ## 種リスト
 
-この地域で知られているシダ植物（小葉植物を含む）です。出典：[只見町植物リスト](https://www.tadami-buna.jp/img/file231.pdf)（[只見町ブナセンター](https://www.tadami-buna.jp/)作成）。
+この地域で知られているシダ植物です。出典：[只見町植物リスト](https://www.tadami-buna.jp/img/file231.pdf)（[只見町ブナセンター](https://www.tadami-buna.jp/)作成）。
 
 {{< include data/_tadami-ferns-ja.md >}}
 
