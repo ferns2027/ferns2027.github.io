@@ -37,9 +37,9 @@ We will travel by public transportation. Participants pay their own fares. The m
 - Very hot weather is expected, so please bring plenty of water.
 - Some sites require collecting permits or the consent of local communities. Plant collecting will be limited to what is permitted, and details will be announced.
 
-## Ferns you are likely to see
+## Species list
 
-Names follow [PPG II](https://github.com/pteridogroup/ppg) (version 2.1.2), except those marked *nom. nud.*
+These ferns and lycophytes are known from the area. Names follow [PPG II](https://github.com/pteridogroup/ppg) (version 2.1.2), except those marked *nom. nud.*
 
 ::: {.family-table}
 | Family | Scientific name |

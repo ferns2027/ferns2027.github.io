@@ -1,6 +1,6 @@
 ---
 title: "Pre-conference Excursion"
-subtitle: "Ferns of the Tadami UNESCO Biosphere Reserve (July 31 -- August 2; dates tentative)"
+subtitle: "Ferns of the Tadami Biosphere Reserve"
 toc: true
 toc-depth: 2
 toc-title: "On this page"
@@ -9,18 +9,16 @@ format:
     include-after-body: carousel.html
 ---
 
-::: {.callout-note}
-This page is a **preliminary outline**. The exact route, schedule, and observation sites are still being decided and will be announced later. The excursion is **not** included in the registration fee (see [Registration](registration.qmd)).
-:::
-
 ## Overview
 
-The pre-conference excursion (July 31 -- August 2, 2027; dates tentative) will visit the [**Tadami UNESCO Biosphere Reserve**](https://www.unesco.org/en/mab/tadami) ([map](https://www.google.com/maps/search/?api=1&query=%E5%8F%AA%E8%A6%8B%E7%94%BA%E3%80%81%E7%A6%8F%E5%B3%B6%E7%9C%8C)), a mountain region of heavy winter snowfall, beech forests, and clear mountain streams. Participants will stay in Tadami for the duration of the excursion and explore several sites in the surrounding mountains and valleys.
+The pre-conference excursion (July 31 -- August 2, 2027) will visit the [Tadami Biosphere Reserve](https://www.tadami-buna.jp/TadamiBR_e-1.pdf) ([map](https://www.google.com/maps/search/?api=1&query=%E5%8F%AA%E8%A6%8B%E7%94%BA%E3%80%81%E7%A6%8F%E5%B3%B6%E7%9C%8C)), known for its beautiful beech forests and as one of the snowiest areas in Japan. We will stay in the town of Tadami and visit several sites in the surrounding mountains and valleys (about 400--600 m above sea level). Because Tadami is remote from urban areas, its rich biodiversity and natural environment remain intact, and ferns grow abundantly throughout. Notably, people here still use wild plants, including royal fern (*Osmunda japonica*) and bracken (*Pteridium aquilinum*), to make their living. It is a destination well worth the long journey. On the way, you will also see the transition from the warm-temperate evergreen broad-leaved forests of Japan's Pacific side to the deciduous broad-leaved forests of the inland and Sea of Japan side.
 
 ::: {.carousel}
 ::: {.carousel-track}
 
 ![Walking through forest with a fern-rich understory](images/tadami-beech-forest.jpg){fig-alt="Two people on a narrow path through a forest with many ferns"}
+
+![Beech (*Fagus crenata*) forest](images/tadami-buna-forest.jpg){fig-alt="Tall, slender beech trunks under a canopy turning yellow"}
 
 ![Nivation (snow-erosion) landforms near Tadami: steep slopes scoured by avalanches](images/tadami-mountain.jpg){fig-alt="A steep, forested mountain with a deep gully"}
 
@@ -40,39 +38,73 @@ The pre-conference excursion (July 31 -- August 2, 2027; dates tentative) will v
 
 ![*Lepisorus annuifrons* (Makino) Ching](images/tadami-lepisorus.jpg){fig-alt="Small strap-shaped ferns growing on a mossy tree branch, seen from below"}
 
+![Royal fern (*Osmunda japonica*) shoots drying in the sun to be preserved as food](images/tadami-zenmai-drying.jpg){fig-alt="Coiled brown fern shoots spread on straw mats on the ground"}
+
 :::
 :::
 
 ## Transportation
 
 - **Bus:** A chartered bus will be provided for the excursion.
-- **Distance from Tokyo:** Tadami is roughly 250--300 km from Tokyo (Haneda Airport), about 5--6 hours one way by bus (estimate; to be confirmed).
-- **Stops along the way:** We plan to make additional stops on the way there and back to see more ferns.
+- **Meeting place and time:** We plan to meet in central Tokyo on the morning of July 31. Details are being arranged.
+- **End of the excursion:** We plan to finish in Yokosuka City, where the conference is held, on the evening of August 2. Details are being arranged.
+- **Distance from Tokyo:** Tadami is about 250--300 km from central Tokyo.
+- **Stops along the way:** On the way there and back, we plan to make observation stops that double as rest breaks, to see many ferns growing in vegetation zones different from Tadami's.
+
+## Fee
+
+The excursion fee is **not** included in the conference registration fee (see [Registration](registration.qmd)).
+
+The fee is expected to be about ¥65,000 per person and is still being finalized. It may vary slightly with the number of people per room.
+
+The fee is expected to include:
+
+- Chartered bus
+- Lodging (2 nights)
+- Bathing tax for the hot spring
+- Day 1: lunch (boxed) and dinner
+- Day 2: breakfast, lunch (boxed), and dinner
+- Day 3: breakfast and lunch (boxed)
+- Insurance
+- A souvenir: a coaster made with the woolly hairs of royal fern (*Osmunda japonica*)
+
+## How to apply
+
+When you register for the conference, select the option to join the pre-conference excursion. We will send you details later.
+
+The application deadline is May 30, 2027 (the same as the conference registration deadline). Applications may close earlier if the excursion fills up.
+
+## Lodging
+
+[Tokinosato Yurari](https://yurari.co.jp/)  
+50 Kamidaira, Nagahama, Tadami Town, Minamiaizu District, Fukushima Prefecture
+
+- **Rooms:** Japanese-style (with toilet, or with bath and toilet) and Western-style (with toilet, or with bath and toilet)
+- **Hot spring:** The water is a sodium chloride-sulfate spring. There is a large communal bath with an open-air bath and sauna. In [Murayu](https://yurari.co.jp/murayu/), a separate building on the grounds, you can also enjoy reddish-brown, iron-rich water fed directly from the source. If you are new to Japanese hot springs, see this guide to [onsen etiquette](https://www.japan.travel/en/ph/story/onsen-etiquette/).
+
+::: {.carousel}
+::: {.carousel-track}
+
+![Tokinosato Yurari](images/tadami-yurari-exterior.jpg){fig-alt="A long, low building with a green roof in front of forested hills"}
+
+![Japanese-style room](images/tadami-yurari-washitsu.jpg){fig-alt="A tatami room with a low table and a window looking onto greenery"}
+
+![Western-style room](images/tadami-yurari-yoshitsu.jpg){fig-alt="A carpeted room with two beds and two sofas"}
+
+:::
+:::
 
 ## Please note
 
-- Please bring waterproof boots and rain gear.
-- Some sites require collecting permits or the consent of local communities. Plant collecting will be limited to what is permitted, and details will be announced.
+- Please bring rain gear.
+- We are arranging for sites where specimens may be collected. Details will be announced later.
 
-Further details on the itinerary, transportation, lodging, and fees will be announced later.
+## Species list
 
-## Ferns you are likely to see
+These ferns and lycophytes are known from the area, as recorded in the [Tadami Town Plant List](https://www.tadami-buna.jp/img/file231.pdf) (in Japanese), compiled by the [Tadami Beech Center](https://www.tadami-buna.jp/). Scientific names follow [PPG II](https://github.com/pteridogroup/ppg) (version 2.1.2).
 
-Species noted during a brief preliminary survey (names following [PPG II](https://pteridogroup.github.io/)):
-
-::: {.family-table}
-| Family | Scientific name |
-|:---|:------|
-| Osmundaceae | *Osmunda japonica* Thunb. |
-| Plagiogyriaceae | *Plagiogyria matsumureana* (Makino) Makino |
-| Dennstaedtiaceae | *Pteridium aquilinum* subsp. *japonicum* (Nakai) Á.Löve & D.Löve |
-| Thelypteridaceae | *Leptogramma mollissima* (Fisch. ex Kunze) Ching |
-| Athyriaceae | *Athyrium deltoidofrons* Makino<br>*Athyrium vidalii* (Franch. & Sav.) Nakai |
-| Blechnaceae | *Spicantopsis niponica* Nakai |
-| Dryopteridaceae | *Arachniodes miqueliana* (Maxim. ex Franch. & Sav.) Ohwi<br>*Arachniodes mutica* (Franch. & Sav.) Ohwi<br>*Arachniodes standishii* (T.Moore) Ohwi<br>*Dryopteris monticola* (Makino) C.Chr.<br>*Dryopteris sabaei* (Franch. & Sav.) C.Chr.<br>*Polystichum retrosopaleaceum* (Kodama) Tagawa<br>*Polystichum tripteron* (Kunze) C.Presl |
-| Polypodiaceae | *Lepisorus annuifrons* (Makino) Ching<br>*Polypodium fauriei* Christ |
-:::
+{{< include data/_tadami-ferns-en.md >}}
 
 ::: {.photo-credits}
-Photos of Tadami: Harufumi Nishida, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Images were resized for web use.
+Photos of the beech forest, drying fern shoots, and Tokinosato Yurari: Atsushi Ebihara. Other photos of Tadami: Harufumi Nishida. All [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Images were resized for web use.
 :::
