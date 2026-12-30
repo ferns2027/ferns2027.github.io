@@ -10,7 +10,7 @@ Registered attendees are welcome to join either or both conferences.
 
 ## Tentative Schedule
 
-- July 31 (Sat.) ~ Aug. 2, 2027 (Mon.): [Pre-conference excursion](pre-excursion.qmd) (dates tentative)
+- July 31 (Sat.) ~ Aug. 2, 2027 (Mon.): [Pre-conference excursion](pre-excursion.qmd)
 - Aug. 3 (Tues.): Asian Fern Symposium and Welcome Reception
 - Aug. 4 (Wed.): [One-day excursion](excursion.qmd)
 - Aug. 5 (Thurs.): International Pteridological Congress (plenary lectures)
