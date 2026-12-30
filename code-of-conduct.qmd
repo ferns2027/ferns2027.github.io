@@ -5,9 +5,9 @@ toc-depth: 2
 toc-title: "On this page"
 ---
 
-The organizers of the International Fern Conference 2027 are dedicated to providing a safe, inclusive, and welcoming environment for all participants, regardless of ethnicity, religion, national origin, professional status, physical appearance, physical ability, neurodivergence, gender, gender identity, sexual orientation, age, or other personal characteristics.
+The organizers of the International Pteridological Congress are dedicated to providing a safe, inclusive, and welcoming environment for all participants, regardless of ethnicity, religion, national origin, professional status, physical appearance, physical ability, neurodivergence, gender, gender identity, sexual orientation, age, or other personal characteristics.
 
-By registering for or taking part in any conference activity, you agree to follow this Code of Conduct. It applies to everyone, including participants, speakers, organizers, staff, volunteers, and sponsors, and to all conference activities: the Asian Pteridology Symposium, the International Fern Conference, the pre-conference and one-day excursions, the welcome reception, the banquet, and online communication related to the conference.
+By registering for or taking part in any conference activity, you agree to follow this Code of Conduct. It applies to everyone, including participants, speakers, organizers, staff, volunteers, and sponsors, and to all conference activities: the Asian Fern Symposium, the International Pteridological Congress, the pre-conference and one-day excursions, the welcome reception, the banquet, and online communication related to the conference.
 
 ## Expectations for participants
 
@@ -45,7 +45,7 @@ By registering for or taking part in any conference activity, you agree to follo
 
 The following are prohibited:
 
-- **Harassment and discrimination**, whether verbal, physical, or written, based on gender, ethnicity, religion, sexual orientation, disability, or any other characteristic. This includes sexual harassment.
+- **Harassment and discrimination**, whether verbal, physical, or written, based on gender, ethnicity, religion, sexual orientation, disability, or any other characteristic.
 - **Intimidation and abuse**, including bullying, stalking, inappropriate physical contact, and unwelcome attention.
 - **Disruption**: sustained interruption of sessions or other conference activities.
 - **Retaliation**: threats or intimidation toward anyone who reports a violation or supports a report.
